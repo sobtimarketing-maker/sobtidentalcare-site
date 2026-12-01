@@ -1,6 +1,6 @@
 TITLE: Milk teeth: fillings, caps and root canal for children
 DATE: 2026-12-03
-DESC: Why decayed milk teeth are worth treating, and how we do it: fillings for small cavities, root canal when decay reaches the nerve, and caps for broken-down teeth.
+DESC: Why decayed milk teeth are worth treating, and how: fillings for small cavities, root canal when decay reaches the nerve, and caps for broken-down teeth.
 AUTHOR: Dr Sobti's Dental Care
 ---
 "They're going to fall out anyway, so why fix them?" We hear this from parents almost every week, and it's a fair question. A milk tooth isn't forever. But some of them have to last until a child is 11 or 12, and a lot can go wrong in those years if a decayed one is left alone.

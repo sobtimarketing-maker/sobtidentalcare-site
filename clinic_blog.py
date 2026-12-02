@@ -10,8 +10,10 @@ Each post is a Markdown file in content/blog/ named NN-slug.md:
     DATE: 2026-11-24
     DESC: Meta description, under 160 characters.
     AUTHOR: Dr Pushkar Sobti | Dr Parul Sharma Sobti | Dr Sobti's Dental Care
+    SEOTITLE: (optional) full Google title, used as-is instead of "TITLE | Dr Sobti's Dental Care"
+    CALL: (optional) number for a "Call" button in the closing box, e.g. 080767 77307
     ---
-    Body in simple Markdown: ## headings, paragraphs, "- " lists, [text](url) links.
+    Body in simple Markdown: ## headings, paragraphs, "- " lists, [text](url) links, **bold**, *italic*.
     A "## Questions" section with **Question?** lines, each followed by its answer, becomes FAQ schema.
 
 A post only appears once its DATE has arrived (India time), so a build never shows a post early.
@@ -34,6 +36,7 @@ def today_ist():
 def inline(s):
     s = e(s, quote=False)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"(?<![*\w])\*([^*\n]+?)\*(?![*\w])", r"<em>\1</em>", s)
     return re.sub(r"\[([^\]]+)\]\(([^)]+)\)", lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', s)
 
 
@@ -45,6 +48,7 @@ def parse(path):
     faq = re.findall(r"\*\*(.+?)\*\*\n(.+)", qs)
     return {"slug": slug, "path": f"blog/{slug}.html", "title": meta["TITLE"], "desc": meta["DESC"],
             "date": dt.date.fromisoformat(meta["DATE"]), "author": meta.get("AUTHOR", "Dr Sobti's Dental Care"),
+            "seo_title": meta.get("SEOTITLE"), "call": meta.get("CALL"),
             "body": main.strip(), "faq": faq}
 
 
@@ -81,10 +85,18 @@ def pages(SITE, layout_helpers):
     if not live:
         return []
 
-    def cta(topic):
+    def tel(num):
+        digits = re.sub(r"\D", "", num).lstrip("0")
+        return "tel:+91" + digits[-10:]
+
+    def cta(topic, call=None):
+        link = wa('I read your post "' + topic + '" and would like to ask about it.')
+        wa_btn = f'<a class="btn {"light" if call else "gold"}" href="{link}" data-track="whatsapp">WhatsApp us</a>'
+        second = (f'<a class="btn gold" href="{tel(call)}" data-track="call">Call {e(call)}</a>{wa_btn}' if call
+                  else f'{wa_btn}<a class="btn light" href="/booking.html">Book a visit</a>')
         return f"""<section><div class="wrap"><div class="cta">
   <div><h2>Have a question about your teeth?</h2><p>Send us a message on WhatsApp or call the clinic. Our front desk will check with the doctor and get back to you with the next step.</p></div>
-  <div class="actions"><a class="btn gold" href="{wa('I read your post "' + topic + '" and would like to ask about it.')}" data-track="whatsapp">WhatsApp us</a><a class="btn light" href="/booking.html">Book a visit</a></div>
+  <div class="actions">{second}</div>
 </div></div></section>"""
 
     def index_page():
@@ -113,7 +125,7 @@ def pages(SITE, layout_helpers):
 {nav}
 <p class="muted"><a href="/blog/">All posts from the clinic</a></p>
 </div></section>
-{cta(p['title'])}"""
+{cta(p['title'], p['call'])}"""
 
     def post_ld(p):
         url = f"{SITE}/{p['path']}"
@@ -121,7 +133,8 @@ def pages(SITE, layout_helpers):
                "datePublished": p["date"].isoformat(), "dateModified": p["date"].isoformat(),
                "inLanguage": "en-IN", "mainEntityOfPage": url,
                "author": ({"@type": "Organization", "name": p["author"], "@id": f"{SITE}/#clinic"}
-                          if p["author"].startswith("Dr Sobti") else {"@type": "Person", "name": p["author"]}),
+                          if p["author"].startswith("Dr Sobti") else {"@type": "Person", "name": p["author"], **({"@id": f"{SITE}/#dr-parul"} if "Parul" in p["author"] else
+                                                                     {"@id": f"{SITE}/#dr-pushkar"} if "Pushkar" in p["author"] else {})}),
                "publisher": {"@id": f"{SITE}/#clinic"}}
         ld = [art, crumbs_schema(p["path"], p["title"])]
         if p["faq"]:
@@ -132,7 +145,7 @@ def pages(SITE, layout_helpers):
             "Everyday dental care explained by the dentists at Dr Sobti's Dental Care, Rajouri Garden: cleaning and air polishing, crowns, children's teeth, braces, root canals and wisdom teeth.",
             index_page, "", [crumbs_schema("blog/", "Blog")], 0.6)]
     for i, p in enumerate(live):
-        out.append((p["path"], f"{p['title']} | Dr Sobti's Dental Care", p["desc"],
+        out.append((p["path"], p["seo_title"] or f"{p['title']} | Dr Sobti's Dental Care", p["desc"],
                     (lambda p=p, i=i: post_page(p, i)), "", post_ld(p), 0.6))
     return out
 

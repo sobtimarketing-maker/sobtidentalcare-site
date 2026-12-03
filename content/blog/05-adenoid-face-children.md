@@ -3,7 +3,7 @@ DATE: 2026-12-02
 DESC: Mouth open all day? Learn the signs of adenoid face in children, why it matters for sleep and growth, and when to get an airway check in Rajouri Garden.
 AUTHOR: Dr Parul Sharma Sobti
 SEOTITLE: Adenoid Face in Children: Signs, Causes and Early Treatment | Dr Sobti's Dental Care, Delhi
-CALL: 080767 77307
+CALL: 087449 85976
 ---
 Look at your child while they watch a cartoon. Is the mouth hanging slightly open? Now look again tonight, after they fall asleep. Still open?
 
@@ -45,6 +45,6 @@ None of this is as frightening as it sounds. Most children adjust within days.
 
 If your child is between 4 and 10 and you recognised them in the list above, come for an airway and bite check. It takes about half an hour, needs no injections, and you will leave knowing whether there is something to treat or nothing to worry about.
 
-Dr Parul sees children at Dr Sobti's Dental Care, Rajouri Garden. [Call 080767 77307](tel:+918076777307) to book a check.
+Dr Parul sees children at Dr Sobti's Dental Care, Rajouri Garden. [Call 087449 85976](tel:+918744985976) to book a check.
 
 *This article is for general awareness and does not replace an examination by a doctor.*

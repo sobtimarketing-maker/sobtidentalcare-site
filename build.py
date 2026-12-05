@@ -13,6 +13,7 @@ from pathlib import Path
 from videos_data import V as VIDEOS, obj as video_obj, card as video_card, JS as VIDEO_JS
 from treatment_pages import TREATMENT_PAGES
 from general_pages import GENERAL_PAGES, GENERAL_VIDEOS
+from appointment_form import APPOINTMENT_FORM
 import clinic_blog
 
 ROOT = Path(__file__).parent
@@ -431,6 +432,7 @@ def layout(path, title, desc, body, current, extra_ld=(), og_image="assets/img/s
 document.addEventListener('click',function(ev){{var a=ev.target.closest&&ev.target.closest('[data-track]');if(a&&window.gtag)gtag('event',a.getAttribute('data-track')+'_click',{{link_url:a.href}})}});}})();
 </script>
 <script src="/assets/ad-visitor.js" defer></script>
+<script src="/assets/wa-form.js" defer></script>
 </body>
 </html>
 """
@@ -675,7 +677,7 @@ def page_home():
     <div class="eyebrow">Dr Sobti's Dental Care · family practice since 1982</div>
     <h1>Dentist and dental clinic in Rajouri Garden, <em>West Delhi</em></h1>
     <p class="lead">Dr Sobti's Dental Care is a family-run dental clinic in Rajouri Garden, J 12/26 above Rajmandir, open all seven days. Come to us for a check-up, tooth pain, fillings, root canals, cleaning and children's teeth, as well as implants with Dr Pushkar Sobti and smile design with Dr Parul Sharma Sobti. Your dentist explains every step before treatment begins, with 3D scanning and our own dental lab in the same building.</p>
-    <div class="actions"><a class="btn" href="/booking.html">Book a visit</a><a class="btn ghost" href="tel:{CLINIC['phone_tel']}" data-track="call">Call {CLINIC['phone_display']}</a></div>
+    <div class="actions"><a class="btn" href="#appointment">Book an appointment</a><a class="btn ghost" href="tel:{CLINIC['phone_tel']}" data-track="call">Call {CLINIC['phone_display']}</a></div>
     {facts}
   </div>
   <div class="photo">
@@ -684,6 +686,7 @@ def page_home():
   </div>
 </div></section>
 
+{APPOINTMENT_FORM}
 <section class="tint" id="today"><div class="wrap">
   <div class="section-head"><div class="eyebrow">Need a dentist soon?</div><h2>Tooth pain, a broken tooth or a check-up</h2>
   <p class="lead">Open every day, Sunday included, 10 am to 7 pm. If you are in pain, call before you come and we will try to see you the same day.</p></div>
@@ -985,12 +988,13 @@ def page_booking():
                     "Fill this in and it opens WhatsApp with your message ready to send. The clinic will confirm a time with you.") + f"""
 <section><div class="wrap">
   <div class="grid g2" style="align-items:start">
-    <form class="book card" id="book" novalidate>
-      <label>Your name<input name="name" required autocomplete="name"></label>
-      <label>Phone number<input name="phone" type="tel" required autocomplete="tel" inputmode="tel"></label>
-      <label>What is it about?<select name="reason">{opts}</select></label>
-      <label>Preferred day and time<input name="when" placeholder="e.g. Saturday morning"></label>
-      <label>Anything else (optional)<textarea name="note" rows="3"></textarea></label>
+    <form class="book card" id="book" data-wa-form data-site="sobtidentalcare.com/booking" novalidate>
+      <label>Your name<input name="name" data-line="Name" required autocomplete="name"></label>
+      <label>Phone number<input name="phone" data-line="Phone" type="tel" required autocomplete="tel" inputmode="tel"></label>
+      <label>What is it about?<select name="reason" data-line="For">{opts}</select></label>
+      <label>Preferred day and time<input name="when" data-line="Preferred time" placeholder="e.g. Saturday morning"></label>
+      <label>Anything else (optional)<textarea name="note" data-line="Note" rows="3"></textarea></label>
+      <p class="wa-form-error" role="alert" style="margin:0;color:#b42318;font-weight:700"></p>
       <button class="btn" type="submit">{WA_ICON.replace('<svg', '<svg width="20" height="20"')} Send on WhatsApp</button>
       <p class="muted" style="margin:0;font-size:.88rem">Nothing is stored on this website. Your details go only into the WhatsApp message you send.</p>
     </form>
@@ -1004,14 +1008,7 @@ def page_booking():
       </ul></div>
     </div>
   </div>
-</div></section>
-<script>
-document.getElementById('book').addEventListener('submit',function(ev){{ev.preventDefault();var f=ev.target;
-if(!f.name.value.trim()||!f.phone.value.trim()){{alert('Please add your name and phone number.');return}}
-var t='Hi, I found you on Google. I would like to book an appointment at Dr Sobti\\'s Dental Care.\\nName: '+f.name.value+'\\nPhone: '+f.phone.value+'\\nAbout: '+f.reason.value+(f.when.value?'\\nPreferred time: '+f.when.value:'')+(f.note.value?'\\nNote: '+f.note.value:'');
-if(window.gtag)gtag('event','booking_whatsapp',{{reason:f.reason.value}});
-window.location.href='{CLINIC['wa_link']}?text='+encodeURIComponent(t)}});
-</script>"""
+</div></section>"""
 
 
 FAQ_GROUPS = [

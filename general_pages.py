@@ -630,3 +630,184 @@ GENERAL_VIDEOS = {
     "kids-dentist-delhi.html": ["HMKI76NpUCw", "K6o1xrWnsJ4", "4pk7Kov41sQ", "kQDuNdLutes"],
     "wisdom-tooth-removal-cost-delhi.html": ["a3YGzvm1YsU", "kQDuNdLutes"],
 }
+
+
+# General dentistry push (Dr, 5 Dec 2026: "We have no general treatment patient now... need to push on google").
+# The Google Smart campaign for general dentistry lands on this site. Semrush India, 5 Dec 2026: "tooth pain treatment"
+# 1,300/mo, "emergency dentist near me" 590, "tooth extraction near me" 320, "tooth filling near me" 260,
+# "dentist open now near me" 3,600. No prices on these new pages (Dr, 22 Nov 2026), no doctor named for routine care.
+GENERAL_PAGES += [
+ {'slug': 'toothache-emergency-dentist-rajouri-garden.html',
+  'wa': 'Tooth pain',
+  'name': 'Tooth pain and dental emergencies',
+  'title': "Tooth Pain? Emergency Dentist in Rajouri Garden, West Delhi | Dr Sobti's Dental Care",
+  'desc': 'Toothache, swelling, a broken tooth or a lost filling? Dentist in Rajouri Garden open 7 days, 10 am to '
+          '7 pm. Call before you come and we try to see you the same day.',
+  'label': 'Treatments · Tooth pain',
+  'h1': 'Tooth pain? Dentist in Rajouri Garden, open 7 days',
+  'intro': "Toothache, a swollen face, a broken tooth or a cap that has come off: call Dr Sobti's Dental Care before "
+           'you set out. We are open every day, Sunday included, from 10 am to 7 pm, and we try to fit in anyone in '
+           'pain the same day.',
+  'sections': [('What we see most days',
+                [['<strong>Toothache</strong>, sharp or throbbing, often worse at night or with something hot or cold;',
+                  '<strong>swelling</strong> of the gum or face, usually from an infected tooth;',
+                  '<strong>a broken or chipped tooth</strong>, or a filling that has fallen out;',
+                  '<strong>a cap or crown that has come off</strong>;',
+                  '<strong>a painful wisdom tooth</strong>, or a sore, swollen gum at the back of the mouth;',
+                  '<strong>a tooth knocked out</strong> or pushed loose in a fall or at sport;',
+                  '<strong>a child with toothache</strong>, including in milk teeth.']]),
+               ('Before you reach us',
+                [['For toothache, rinse with warm salt water and take a painkiller you normally use, as written on '
+                  'the pack. Don\'t put an aspirin on the gum: it burns the gum.',
+                  'For swelling, hold a cold pack on the outside of the cheek. Don\'t use a hot pack.',
+                  'For a knocked-out adult tooth, pick it up by the white top, not the root. Rinse it briefly, then '
+                  'put it back in place or keep it in a cup of milk, and come straight in. The first hour matters '
+                  'most.',
+                  'For a broken tooth or a cap that came off, keep the piece or the cap and bring it with you.'],
+                 '<strong>Go to a hospital emergency straight away</strong> if the swelling is spreading to the eye '
+                 'or neck, you find it hard to swallow or breathe, or you have a high fever with the swelling. These '
+                 'need hospital care first.']),
+               ('What happens at the visit',
+                ['First we find the cause. Tooth pain can come from a deep cavity, an infected nerve, a cracked '
+                 'tooth, the gum, a wisdom tooth or even the sinus. We look, and take an X-ray, or a CBCT 3D scan in '
+                 'the clinic if a closer look is needed.',
+                 'Then we deal with the pain, usually on the same visit. Depending on the tooth, that can be a '
+                 'filling, starting a <a href="/root-canal-cost-delhi.html">root canal</a> to clean out the infected '
+                 'nerve, draining an abscess, recementing a cap, or taking out a tooth that can\'t be saved. Everything '
+                 'is done under local anaesthetic, and laughing gas is there if you are nervous.',
+                 'Before any longer treatment you get the plan and the cost in writing, so the rest can be booked '
+                 'at a time that suits you.']),
+               ('Why painkillers and antibiotics alone don\'t fix it',
+                ['They can quieten the pain for a few days, but the cause is still inside the tooth. The pain usually '
+                 'comes back, often worse, and a small problem that needed a filling can turn into one that needs a '
+                 'root canal or an extraction. It is worth getting the tooth looked at even if the pain has settled.'])],
+  'facts': [('Open', '7 days, Sunday included, 10 am to 7 pm'),
+            ('Same day', 'We try to see people in pain the same day. Call first.'),
+            ('X-ray and CBCT', 'In the clinic'),
+            ('Comfort', 'Local anaesthetic, laughing gas if needed')],
+  'faq': [('Can I see a dentist today for tooth pain?',
+           'Call us on 87449 85976 or WhatsApp 80767 77307. We try to fit in anyone in pain the same day, so call '
+           'before you come and the front desk will give you the earliest time.'),
+          ('Are you open on Sunday?',
+           'Yes. The Rajouri Garden clinic is open all seven days, 10 am to 7 pm.'),
+          ('Are you open 24 hours?',
+           'No, we are open from 10 am to 7 pm every day. If you have severe swelling, trouble breathing or '
+           'swallowing, or an injury to the face at night, go to the nearest hospital emergency.'),
+          ('My tooth pain stopped. Do I still need to come?',
+           'Usually yes. Pain that stops on its own can mean the nerve inside the tooth has died, and the '
+           'infection can carry on without pain. A quick check and an X-ray will tell.'),
+          ('Will you take the tooth out?',
+           'Only if it can\'t be saved. Most painful teeth can be kept with a filling or a root canal, and we will '
+           'explain the options before anything is done.'),
+          ('How much does emergency treatment cost?',
+           'It depends on what the tooth needs. Send us a WhatsApp message on 80767 77307 or call 87449 85976. '
+           'After the check-up you get the cost in writing before anything is done.')],
+  'cta': 'Tell us about your tooth'},
+
+ {'slug': 'tooth-filling-rajouri-garden.html',
+  'wa': 'Tooth filling',
+  'name': 'Tooth fillings',
+  'title': "Tooth Filling in Rajouri Garden: Tooth-Coloured Fillings | Dr Sobti's Dental Care",
+  'desc': 'Tooth-coloured fillings for cavities, broken teeth and old silver fillings at Dr Sobti\'s Dental Care, '
+          'Rajouri Garden, West Delhi. Open 7 days, 10 am to 7 pm.',
+  'label': 'Treatments · Fillings',
+  'h1': 'Tooth fillings in Rajouri Garden',
+  'intro': 'A cavity caught early needs only a small filling. At Dr Sobti\'s Dental Care in Rajouri Garden we use '
+           'tooth-coloured fillings that match your tooth, and most fillings are done in one short visit.',
+  'sections': [('Signs you may need a filling',
+                [['a twinge with cold water, ice cream or sweets;',
+                  'food getting stuck in the same place every time;',
+                  'a dark spot or a small hole you can feel with your tongue;',
+                  'a sharp edge where a bit of tooth or an old filling has broken.'],
+                 'Small cavities often don\'t hurt at all, which is why they are usually found at a check-up or on an '
+                 'X-ray.']),
+               ('Tooth-coloured fillings',
+                ['We use composite, a tooth-coloured material that bonds to the tooth. It is shaded to match, so the '
+                 'filling is hard to see, and because it sticks to the tooth we remove less healthy tooth than an old '
+                 'silver filling needed.',
+                 'If you have old silver fillings that are cracked or leaking, we can replace them. A tooth with a very '
+                 'large cavity may need an inlay or a <a href="/dental-crown-cost-delhi.html">crown</a> made in our own '
+                 'lab instead, because a big filling can crack.']),
+               ('The visit',
+                ['The tooth is numbed so you don\'t feel the work. The decay is cleaned out, the filling is placed in '
+                 'layers and hardened with a blue light, then shaped so your bite feels normal. You can eat as soon '
+                 'as the numbness wears off.']),
+               ('When it is more than a filling',
+                ['If the decay has reached the nerve, the tooth usually aches on its own or keeps you up at night. '
+                 'Then a filling is not enough and the tooth needs a <a href="/root-canal-cost-delhi.html">root '
+                 'canal</a>. That is the main reason to fill a cavity while it is still small.',
+                 'Children\'s milk teeth get fillings too. See <a href="/kids-dentist-delhi.html">children\'s '
+                 'dentistry</a>.'])],
+  'facts': [('Material', 'Tooth-coloured composite'),
+            ('Visits', 'Usually one'),
+            ('Comfort', 'Local anaesthetic, laughing gas if needed')],
+  'faq': [('How long does a tooth filling take?',
+           'Usually 20 to 45 minutes for one tooth, depending on the size and where it is.'),
+          ('Does getting a filling hurt?',
+           'The tooth is numbed first, so you feel pressure and vibration but not pain. It may feel a little '
+           'sensitive for a few days afterwards.'),
+          ('How long do tooth-coloured fillings last?',
+           'Many years with good brushing and regular check-ups. Very large fillings on back teeth wear faster, and '
+           'for those a crown may last longer.'),
+          ('Can you replace my old silver fillings?',
+           'Yes, if they are cracked, leaking or decayed around the edges. We check them first and only replace '
+           'the ones that need it.'),
+          ('How much does a filling cost?',
+           'It depends on the size of the cavity and the tooth. Send us a WhatsApp message on 80767 77307 or call '
+           '87449 85976. After the check-up you get the cost in writing before anything is done.')],
+  'cta': 'Ask about a filling'},
+
+ {'slug': 'tooth-extraction-rajouri-garden.html',
+  'wa': 'Tooth extraction',
+  'name': 'Tooth extraction',
+  'title': "Tooth Extraction in Rajouri Garden, West Delhi | Dr Sobti's Dental Care",
+  'desc': 'Gentle tooth removal at Dr Sobti\'s Dental Care, Rajouri Garden: local anaesthetic, laughing gas if you '
+          'are nervous, and options to replace the tooth. Open 7 days.',
+  'label': 'Treatments · Extraction',
+  'h1': 'Tooth extraction in Rajouri Garden',
+  'intro': 'We save a tooth whenever we sensibly can. When one can\'t be saved, it is taken out gently under local '
+           'anaesthetic at our Rajouri Garden clinic, with laughing gas if you are nervous.',
+  'sections': [('When a tooth needs to come out',
+                [['it is broken or decayed too far to repair;',
+                  'it is very loose because of gum disease;',
+                  'an infection keeps coming back even after treatment;',
+                  'a wisdom tooth is causing trouble (see <a href="/wisdom-tooth-removal-cost-delhi.html">wisdom tooth '
+                  'removal</a>);',
+                  'a milk tooth won\'t fall out and is blocking the adult tooth, or braces need the space.'],
+                 'If there is a reasonable way to keep the tooth, such as a <a href="/root-canal-cost-delhi.html">root '
+                 'canal</a> and a crown, we will tell you first, with the pros and cons of each.']),
+               ('On the day',
+                ['The tooth and gum are numbed, so you feel pushing but not pain. Most extractions take a few '
+                 'minutes. A broken tooth or a tooth with curved roots may be taken out in parts so less bone is '
+                 'disturbed. If the roots are close to a nerve or the sinus, we check on a CBCT 3D scan in the '
+                 'clinic first.']),
+               ('Afterwards',
+                [['Bite on the gauze for 30 to 45 minutes.',
+                  'Eat soft, cool food for the rest of the day and chew on the other side.',
+                  'Don\'t smoke, spit hard or use a straw for two or three days, so the clot stays in place.',
+                  'Some soreness for a day or two is normal and normal painkillers usually manage it.'],
+                 'If anything worries you while it heals, WhatsApp us on 80767 77307.']),
+               ('Replacing the tooth',
+                ['A gap at the back lets the teeth beside it tip and the opposite tooth drift. You can fill it with '
+                 'a <a href="/dental-bridge-delhi.html">bridge</a>, a denture, or a '
+                 '<a href="https://dentalimplantsdelhi.com/">dental implant</a>. Sometimes an implant can be placed on '
+                 'the same day the tooth comes out. We talk this through before the extraction, so you can plan.'])],
+  'facts': [('Comfort', 'Local anaesthetic, laughing gas if needed'),
+            ('Scan', 'CBCT in the clinic when roots are near a nerve or the sinus'),
+            ('After', 'Most people are back to normal the next day')],
+  'faq': [('Does tooth extraction hurt?',
+           'Not during it, because the area is numb. It is sore for a day or two afterwards, and normal painkillers '
+           'usually manage it.'),
+          ('Can my tooth be saved instead?',
+           'Often, yes. Many painful teeth can be kept with a root canal and a crown. We check first and tell you '
+           'honestly whether saving it makes sense.'),
+          ('How long does healing take?',
+           'The gum closes over in one to two weeks. The bone underneath takes a few months to fill in fully.'),
+          ('Can I get an implant on the same day?',
+           'Sometimes, if the bone and gum are healthy. This is planned on a CBCT scan before the extraction.'),
+          ('How much does a tooth extraction cost?',
+           'It depends on the tooth and whether it is a simple or surgical extraction. Send us a WhatsApp message on '
+           '80767 77307 or call 87449 85976. After the check-up you get the cost in writing before anything is '
+           'done.')],
+  'cta': 'Ask about your tooth'},
+]

@@ -120,6 +120,7 @@ FONTS = "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..1
 
 # Named links to the main treatment pages, always visible under the header (Dr, 16 Nov 2026).
 QUICK_NAV = [
+    ("toothache-emergency-dentist-rajouri-garden.html", "Tooth pain? Open 7 days"),  # general dentistry push, 5 Dec 2026
     ("same-day-dental-implants-rajouri-garden.html", "Same-day implants"),
     ("all-on-x-full-mouth-implants-rajouri-garden.html", "All-on-X full mouth"),
     ("implant-crowns-bridges-rajouri-garden.html", "Implant crowns &amp; bridges"),
@@ -429,6 +430,7 @@ def layout(path, title, desc, body, current, extra_ld=(), og_image="assets/img/s
 (function(){{var b=document.querySelector('.menu-btn'),n=document.getElementById('nav');if(b&&n)b.addEventListener('click',function(){{var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)}});
 document.addEventListener('click',function(ev){{var a=ev.target.closest&&ev.target.closest('[data-track]');if(a&&window.gtag)gtag('event',a.getAttribute('data-track')+'_click',{{link_url:a.href}})}});}})();
 </script>
+<script src="/assets/ad-visitor.js" defer></script>
 </body>
 </html>
 """
@@ -491,7 +493,9 @@ TREATMENT_GROUPS = [
             ("Clear aligners (invisible braces)", "/clear-aligners-cost-delhi.html", ""),
             ("Wisdom tooth removal", "/wisdom-tooth-removal-cost-delhi.html", "Dr Pushkar Sobti"),
             ("TMJ and jaw pain", "/tmj-jaw-pain-treatment-delhi.html", "night guards, splints"),
-            ("Fillings, extractions and dentures", "/booking.html", ""),
+            ("Tooth pain and dental emergencies", "/toothache-emergency-dentist-rajouri-garden.html", "open 7 days"),
+            ("Tooth-coloured fillings", "/tooth-filling-rajouri-garden.html", ""),
+            ("Tooth extraction", "/tooth-extraction-rajouri-garden.html", ""),
         ],
         "more": ("/booking.html", "Book a check-up"),
     },
@@ -651,6 +655,7 @@ HOME_FAQ = [
     ("Do you place dental implants at the clinic?", "Yes. Dr Pushkar Sobti places implants at the clinic, from single teeth to full mouth implants, planned on the clinic's own CBCT 3D scanner."),
     ("Is the clinic open on Sunday?", "Yes. Dr Sobti's Dental Care in Rajouri Garden is open on Sundays too, 10 am to 7 pm, which helps patients from across West Delhi who cannot come on weekdays."),
     ("Which areas do your patients come from?", "Mostly West Delhi: Rajouri Garden, Punjabi Bagh, Tagore Garden, Subhash Nagar, Ramesh Nagar, Tilak Nagar, Janakpuri, Vikaspuri and Paschim Vihar. Implant patients also travel from elsewhere in Delhi NCR and from abroad."),
+    ("Can I see a dentist today for tooth pain?", "Call 87449 85976 or WhatsApp 80767 77307 before you come. The clinic is open every day from 10 am to 7 pm, and the front desk tries to fit in anyone in pain the same day."),
     ("Do you treat children?", "Yes. The clinic sees patients of all ages, including children, for check-ups, fillings and other routine care."),
     ("Who places dental implants at Dr Sobti's Dental Care?", "Dr Pushkar Sobti (BDS, MDS, PG in Oral Implantology, UCAM), who has placed more than 5,000 implants since 2009. A single implant with crown starts from ₹35,000 and All-on-X (All-on-4 or All-on-6) from ₹2,00,000 per jaw; the exact price follows a CBCT scan."),
     ("How do patients rate the clinic?", "Dr Sobti's Dental Care in Rajouri Garden is rated 5.0 out of 5 from 126 Google reviews. Patients most often mention the in-house CBCT scan and lab, clear explanations before treatment and painless procedures."),
@@ -668,8 +673,8 @@ def page_home():
     return f"""<section class="hero"><div class="wrap">
   <div>
     <div class="eyebrow">Dr Sobti's Dental Care · family practice since 1982</div>
-    <h1>Dental clinic in Rajouri Garden, <em>West Delhi</em></h1>
-    <p class="lead">Dr Sobti's Dental Care is a family-run dental clinic in Rajouri Garden, J 12/26 above Rajmandir, open all seven days. Your dentist here explains every step before treatment begins. The clinic is led by implantologist Dr Pushkar Sobti and aesthetic dentist Dr Parul Sharma Sobti. Implants, smile design and everyday dentistry, with 3D scanning and our own dental lab in the same building.</p>
+    <h1>Dentist and dental clinic in Rajouri Garden, <em>West Delhi</em></h1>
+    <p class="lead">Dr Sobti's Dental Care is a family-run dental clinic in Rajouri Garden, J 12/26 above Rajmandir, open all seven days. Come to us for a check-up, tooth pain, fillings, root canals, cleaning and children's teeth, as well as implants with Dr Pushkar Sobti and smile design with Dr Parul Sharma Sobti. Your dentist explains every step before treatment begins, with 3D scanning and our own dental lab in the same building.</p>
     <div class="actions"><a class="btn" href="/booking.html">Book a visit</a><a class="btn ghost" href="tel:{CLINIC['phone_tel']}" data-track="call">Call {CLINIC['phone_display']}</a></div>
     {facts}
   </div>
@@ -677,6 +682,20 @@ def page_home():
     <img src="/assets/img/clinic-reception-waiting.jpg" alt="Reception and waiting area at Dr Sobti's Dental Care, Rajouri Garden" width="1280" height="720" fetchpriority="high">
     <a class="badge" href="/reviews.html" style="text-decoration:none"><b>{CLINIC['rating']}</b><div><div class="stars">★★★★★</div><small>{CLINIC['review_count']} Google reviews</small></div></a>
   </div>
+</div></section>
+
+<section class="tint" id="today"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Need a dentist soon?</div><h2>Tooth pain, a broken tooth or a check-up</h2>
+  <p class="lead">Open every day, Sunday included, 10 am to 7 pm. If you are in pain, call before you come and we will try to see you the same day.</p></div>
+  <div class="grid g3">
+    <a class="card" href="/toothache-emergency-dentist-rajouri-garden.html"><h3>Tooth pain or swelling</h3><p class="muted">Toothache, a swollen gum, a broken tooth or a cap that came off.</p></a>
+    <a class="card" href="/root-canal-cost-delhi.html"><h3>Root canal</h3><p class="muted">Done under a microscope, often in a single sitting.</p></a>
+    <a class="card" href="/tooth-filling-rajouri-garden.html"><h3>Fillings</h3><p class="muted">Tooth-coloured fillings, usually in one short visit.</p></a>
+    <a class="card" href="/teeth-cleaning-cost-delhi.html"><h3>Cleaning</h3><p class="muted">Scaling and air polishing for tartar and tea or coffee stains.</p></a>
+    <a class="card" href="/kids-dentist-delhi.html"><h3>Children</h3><p class="muted">Gentle first visits, fillings for milk teeth, laughing gas if nervous.</p></a>
+    <a class="card" href="/tooth-extraction-rajouri-garden.html"><h3>Extractions</h3><p class="muted">Only when a tooth can't be saved, done gently.</p></a>
+  </div>
+  <p class="actions" style="margin-top:22px"><a class="btn" href="tel:{CLINIC['phone_tel']}" data-track="call">Call {CLINIC['phone_display']}</a><a class="btn ghost" href="{wa('I have a problem with my tooth.')}" data-track="whatsapp">WhatsApp {CLINIC['wa_display']}</a></p>
 </div></section>
 
 <section id="treatments"><div class="wrap">
@@ -1366,6 +1385,8 @@ WEST_DELHI_FAQ = [
 
 
 AREA_TREATMENTS = """<ul>
+  <li><a href="/toothache-emergency-dentist-rajouri-garden.html">Tooth pain and dental emergencies</a>, open 7 days</li>
+  <li><a href="/tooth-filling-rajouri-garden.html">Tooth-coloured fillings</a> and <a href="/tooth-extraction-rajouri-garden.html">gentle extractions</a></li>
   <li><a href="/teeth-cleaning-cost-delhi.html">Teeth cleaning, scaling and air polishing</a></li>
   <li><a href="/zirconia-crowns-delhi.html">Zirconia crowns</a> and <a href="/dental-bridge-delhi.html">dental bridges</a>, made in our own lab</li>
   <li><a href="/root-canal-cost-delhi.html">Root canal treatment</a>, often in a single sitting</li>
@@ -1622,8 +1643,8 @@ def page_404():
 
 
 PAGES = [
-    ("index.html", "Dental Clinic in Rajouri Garden, West Delhi | Dr Sobti's Dental Care",
-     "Dental clinic in Rajouri Garden: Dr Sobti's Dental Care, J 12/26, above Rajmandir, New Delhi. Dental implants, veneers, whitening, root canal and family dentistry. Open 7 days, 10 am to 7 pm. Call +91 87449 85976.",
+    ("index.html", "Dentist in Rajouri Garden, West Delhi: Dental Clinic Open 7 Days | Dr Sobti's Dental Care",
+     "Dentist in Rajouri Garden: Dr Sobti's Dental Care, J 12/26, above Rajmandir. Tooth pain, root canals, fillings, cleaning, children's dentistry, implants and smile design. Open 7 days, 10 am to 7 pm. Call 87449 85976.",
      page_home, "index.html", [faq_schema(HOME_FAQ)], 1.0),
     ("about.html", "About Us and Our Dentists | Dr Sobti's Dental Care, Rajouri Garden",
      "Meet Dr Pushkar Sobti (implantologist) and Dr Parul Sharma Sobti (aesthetic dentist), and see inside the clinic in Rajouri Garden: CBCT, dental microscope and in-house lab.",

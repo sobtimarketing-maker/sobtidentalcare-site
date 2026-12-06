@@ -498,6 +498,8 @@ TREATMENT_GROUPS = [
             ("Tooth pain and dental emergencies", "/toothache-emergency-dentist-rajouri-garden.html", "open 7 days"),
             ("Tooth-coloured fillings", "/tooth-filling-rajouri-garden.html", ""),
             ("Tooth extraction", "/tooth-extraction-rajouri-garden.html", ""),
+            ("Gum treatment", "/gum-treatment-rajouri-garden.html", "bleeding, swollen gums"),
+            ("Dentures", "/dentures-rajouri-garden.html", "full, partial, repairs"),
         ],
         "more": ("/booking.html", "Book a check-up"),
     },
@@ -816,8 +818,11 @@ def page_treatments():
         ("Our in-house lab", "Titanium Arts Dental Studio makes our crowns, veneers and implant teeth on the same floor.", "/lab.html", "See the lab"),
         ("Teeth cleaning", "Scaling and air polishing to remove tartar and stains.", "/teeth-cleaning-cost-delhi.html", "Cleaning and air polishing"),
         ("Wisdom tooth removal", "Surgical removal of impacted wisdom teeth, planned on a scan when needed.", "/wisdom-tooth-removal-cost-delhi.html", "Wisdom teeth"),
-        ("Fillings and extractions", "Tooth-coloured fillings, and gentle extractions when a tooth cannot be saved.", "/booking.html", "Book"),
-        ("Dentures", "Full and partial dentures.", "/booking.html", "Book"),
+        ("Tooth pain and emergencies", "Toothache, swelling, a broken tooth or a lost cap. Open 7 days; call first.", "/toothache-emergency-dentist-rajouri-garden.html", "Tooth pain"),
+        ("Tooth fillings", "Tooth-coloured fillings, usually in one short visit.", "/tooth-filling-rajouri-garden.html", "Fillings"),
+        ("Tooth extraction", "Gentle extractions when a tooth cannot be saved.", "/tooth-extraction-rajouri-garden.html", "Extraction"),
+        ("Gum treatment", "Bleeding, swollen or receding gums: gum check, deep cleaning and laser.", "/gum-treatment-rajouri-garden.html", "Gums"),
+        ("Dentures", "Full and partial dentures, relines and repairs.", "/dentures-rajouri-garden.html", "Dentures"),
         ("Children's dentistry", "Check-ups, fillings, root canals and crowns for milk teeth, and early braces checks.", "/kids-dentist-delhi.html", "Children's dentistry"),
         ("Emergency dental care", "Toothache, swelling, a broken tooth or a lost crown. Call or WhatsApp and we will fit you in the same day where we can.", f"tel:{CLINIC['phone_tel']}", "Call now"),
     ]
@@ -1384,7 +1389,8 @@ WEST_DELHI_FAQ = [
 AREA_TREATMENTS = """<ul>
   <li><a href="/toothache-emergency-dentist-rajouri-garden.html">Tooth pain and dental emergencies</a>, open 7 days</li>
   <li><a href="/tooth-filling-rajouri-garden.html">Tooth-coloured fillings</a> and <a href="/tooth-extraction-rajouri-garden.html">gentle extractions</a></li>
-  <li><a href="/teeth-cleaning-cost-delhi.html">Teeth cleaning, scaling and air polishing</a></li>
+  <li><a href="/teeth-cleaning-cost-delhi.html">Teeth cleaning, scaling and air polishing</a> and <a href="/gum-treatment-rajouri-garden.html">gum treatment</a></li>
+  <li><a href="/dentures-rajouri-garden.html">Dentures</a>: full, partial and repairs</li>
   <li><a href="/zirconia-crowns-delhi.html">Zirconia crowns</a> and <a href="/dental-bridge-delhi.html">dental bridges</a>, made in our own lab</li>
   <li><a href="/root-canal-cost-delhi.html">Root canal treatment</a>, often in a single sitting</li>
   <li><a href="/kids-dentist-delhi.html">Children's dentistry</a>, with laughing gas for nervous children</li>

@@ -811,3 +811,118 @@ GENERAL_PAGES += [
            'done.')],
   'cta': 'Ask about your tooth'},
 ]
+
+
+# Every dental search within 5 km (Dr, 6 Dec 2026). The all-treatments Google campaign needs a landing page for
+# dentures and for gum treatment. No prices, no doctor named, no claims about gum surgery being done in-house.
+GENERAL_PAGES += [
+ {'slug': 'dentures-rajouri-garden.html',
+  'wa': 'Dentures',
+  'name': 'Dentures',
+  'title': "Dentures in Rajouri Garden: Full and Partial Dentures | Dr Sobti's Dental Care",
+  'desc': 'Full and partial dentures, denture repairs and relines, and fixed options on implants at Dr Sobti\'s Dental '
+          'Care, Rajouri Garden, West Delhi. Open 7 days, 10 am to 7 pm.',
+  'label': 'Treatments · Dentures',
+  'h1': 'Dentures in Rajouri Garden',
+  'intro': 'New dentures, a partial denture for a few missing teeth, or help with an old set that has gone loose. At '
+           'Dr Sobti\'s Dental Care in Rajouri Garden we take time over the fit and the bite, because that is what '
+           'makes a denture comfortable to eat and talk with.',
+  'sections': [('Types of dentures',
+                [['<strong>Complete dentures</strong> replace all the teeth in the upper or lower jaw.',
+                  '<strong>Partial dentures</strong> fill gaps when some of your own teeth are still there. They clip '
+                  'onto the remaining teeth and can be taken out to clean.',
+                  '<strong>Implant-supported dentures</strong> snap onto two or more implants, so they don\'t move '
+                  'when you eat. See <a href="https://dentalimplantsdelhi.com/">dental implants in Delhi</a>.',
+                  '<strong>Fixed teeth on implants</strong>, which stay in all the time, are another option for a '
+                  'whole jaw. See <a href="/all-on-x-full-mouth-implants-rajouri-garden.html">All-on-X full mouth '
+                  'implants</a>.']]),
+               ('How new dentures are made',
+                ['It takes a few short visits. We take impressions and measure how your jaws meet, then you try the '
+                 'teeth in wax so you can see the shape and colour before the denture is finished. After it is '
+                 'fitted, we check it again once you have worn it for a few days and ease any sore spots.']),
+               ('Loose or broken dentures',
+                ['The gums and bone under a denture shrink slowly over the years, so a set that fitted well can start '
+                 'to rock, click or rub. A reline reshapes the fitting side so it sits snugly again. Cracked dentures '
+                 'and broken-off teeth can often be repaired. If the denture is very old or worn flat, a new one is '
+                 'usually better, and we will tell you which makes sense.']),
+               ('Getting used to dentures',
+                [['Start with soft food cut into small pieces, and chew on both sides at once.',
+                  'Read aloud for a few days. Speech settles quickly.',
+                  'Take dentures out at night and keep them in water, and brush them every day.',
+                  'Come back if anything rubs. Small sore spots are easy to adjust.']])],
+  'facts': [('Types', 'Complete, partial, implant-supported'),
+            ('Repairs', 'Relines and repairs for old dentures'),
+            ('Visits', 'A few short visits for a new set')],
+  'faq': [('How long does it take to make dentures?',
+           'Usually a few visits over two to three weeks: impressions, bite records, a try-in, then the fit.'),
+          ('My denture is loose. Can it be fixed?',
+           'Often, yes. A reline reshapes the fitting side to match your gums as they are now. If the denture is very '
+           'old or worn, a new one may work better.'),
+          ('Can I eat normally with dentures?',
+           'Most people manage everyday food after a few weeks of practice. If a lower denture keeps lifting, two '
+           'implants to hold it in place make a big difference.'),
+          ('Partial denture or bridge?',
+           'A bridge is fixed but needs the teeth beside the gap shaped for crowns. A partial denture comes out and '
+           'leaves those teeth untouched. We look at your teeth and explain which suits you. See <a '
+           'href="/dental-bridge-delhi.html">dental bridges</a>.'),
+          ('How much do dentures cost?',
+           'It depends on the type and how many teeth. Call 87449 85976 or send a WhatsApp message on 80767 77307. '
+           'After the check-up you get the cost in writing before anything is done.')],
+  'cta': 'Ask about dentures'},
+
+ {'slug': 'gum-treatment-rajouri-garden.html',
+  'wa': 'Gum problem',
+  'name': 'Gum treatment',
+  'title': "Gum Treatment in Rajouri Garden: Bleeding and Swollen Gums | Dr Sobti's Dental Care",
+  'desc': 'Bleeding, swollen or receding gums? Gum check, deep cleaning and laser gum care at Dr Sobti\'s Dental Care, '
+          'Rajouri Garden, West Delhi. Open 7 days, 10 am to 7 pm.',
+  'label': 'Treatments · Gums',
+  'h1': 'Gum treatment in Rajouri Garden',
+  'intro': 'Gums that bleed when you brush, look swollen, feel sore or seem to be pulling back from the teeth are '
+           'telling you something. At Dr Sobti\'s Dental Care in Rajouri Garden we check how far the problem has '
+           'gone and treat it before teeth start to loosen.',
+  'sections': [('Signs of gum disease',
+                [['bleeding when you brush or floss;',
+                  'red, puffy or tender gums;',
+                  'bad breath or a bad taste that keeps coming back;',
+                  'gums pulling back so the teeth look longer;',
+                  'teeth that feel loose or have started to move apart.'],
+                 'Early gum disease usually doesn\'t hurt, which is why many people only notice it late. Read more in '
+                 '<a href="/blog/bleeding-gums-when-brushing.html">bleeding gums when you brush</a>.']),
+               ('The gum check',
+                ['We measure the small pocket between each tooth and the gum, look for tartar under the gum line, and '
+                 'take X-rays if needed to see the bone that holds the teeth. You get a clear picture of which areas '
+                 'are healthy and which need treatment.']),
+               ('Treatment',
+                [['<strong>Scaling and polishing</strong> for early gum inflammation. See <a '
+                  'href="/teeth-cleaning-cost-delhi.html">teeth cleaning</a>.',
+                  '<strong>Deep cleaning below the gum line</strong> (root planing) when tartar has built up in deeper '
+                  'pockets. It is done under local anaesthetic, usually one quarter of the mouth at a time.',
+                  '<strong>Laser</strong> to help clean and disinfect gum pockets.',
+                  '<strong>A home-care plan</strong>: the right brush, cleaning between the teeth, and how often to '
+                  'come back.'],
+                 'If the disease has gone further and needs gum surgery, we will explain why and what the options '
+                 'are.']),
+               ('Keeping it under control',
+                ['Gum disease can be held steady, but it comes back if tartar builds up again. Most people with gum '
+                 'problems do best with a cleaning every three to four months rather than six. Smoking and '
+                 'uncontrolled diabetes make gum disease worse, so we may ask about both.'])],
+  'facts': [('First step', 'Gum check and pocket measurement'),
+            ('Treatment', 'Scaling, deep cleaning, laser'),
+            ('Comfort', 'Local anaesthetic for deep cleaning')],
+  'faq': [('Why do my gums bleed when I brush?',
+           'Usually because plaque and tartar along the gum line have made the gums inflamed. Brushing more gently '
+           'won\'t fix it. A cleaning and better cleaning between the teeth usually will.'),
+          ('Can receding gums grow back?',
+           'Gums don\'t grow back on their own, but treatment stops them receding further. We check why they have '
+           'receded, whether from gum disease or from brushing too hard.'),
+          ('Is deep cleaning painful?',
+           'The area is numbed first, so it is comfortable. The gums can feel tender for a day or two afterwards.'),
+          ('Can loose teeth from gum disease be saved?',
+           'Often, if treated early enough. The sooner the gums are treated, the better the chance of keeping the '
+           'teeth.'),
+          ('How much does gum treatment cost?',
+           'It depends on how many areas need treatment. Call 87449 85976 or send a WhatsApp message on 80767 77307. '
+           'After the gum check you get the cost in writing before anything is done.')],
+  'cta': 'Ask about your gums'},
+]

@@ -1578,8 +1578,10 @@ def page_general(g):
   {video_grid(vids)}
 </div></section>
 {VIDEO_JS}""" if vids else "")
-    buttons = (f'</p><p class="actions" style="margin-top:22px"><a class="btn" href="{link}" data-track="whatsapp">WhatsApp {CLINIC["wa_display"]}</a>'
-               f'<a class="btn ghost" href="tel:{CLINIC["phone_tel"]}" data-track="call">Call {CLINIC["phone_display"]}</a>')
+    # Call first (Dr, 6 Dec 2026: someone in pain should call straight away to tell the problem and book).
+    buttons = (f'</p><p class="actions" style="margin-top:22px"><a class="btn" href="tel:{CLINIC["phone_tel"]}" data-track="call">Call now: {CLINIC["phone_display"]}</a>'
+               f'<a class="btn ghost" href="{link}" data-track="whatsapp">WhatsApp {CLINIC["wa_display"]}</a></p>'
+               f'<p class="muted" style="margin-top:10px">Tell us the problem on the phone and the front desk books your visit. Open 7 days, 10 am to 7 pm.')
     if g.get("prices"):  # starting prices only, never exact costs (Dr, 22 Nov 2026)
         rows = "".join(f"<li><strong>{e(i)}</strong>: {e(v)}</li>" for i, v in g["prices"])
         price_box = f"""<div class="pricebox"><h3>Starting prices</h3><ul>{rows}</ul>
@@ -1605,7 +1607,7 @@ def page_general(g):
 <section><div class="wrap" style="max-width:860px">
   <div class="section-head"><h2>Questions</h2><p class="muted">Ask anything else on <a href="{link}">WhatsApp</a>.</p></div>
   {faq}
-  <p class="actions" style="margin-top:24px"><a class="btn" href="{link}" data-track="whatsapp">{e(g["cta"])} on WhatsApp</a><a class="btn ghost" href="/treatments.html">See all treatments</a></p>
+  <p class="actions" style="margin-top:24px"><a class="btn" href="tel:{CLINIC['phone_tel']}" data-track="call">Call {CLINIC['phone_display']}</a><a class="btn ghost" href="{link}" data-track="whatsapp">{e(g["cta"])} on WhatsApp</a></p>
 </div></section>"""
 
 

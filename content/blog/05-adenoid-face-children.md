@@ -29,7 +29,7 @@ One sign on its own means little. Three or four together deserve a proper look.
 
 ## Why I take it seriously
 
-A child who breathes through the mouth at night usually sleeps badly. And a child who sleeps badly rarely looks sleepy. They look restless, distracted and quick to melt down. Teachers notice it as poor attention. Parents often start wondering about ADHD.
+A child who breathes through the mouth at night usually sleeps badly. And a child who sleeps badly rarely looks sleepy. They look restless, distracted and quick to melt down. Teachers notice it as poor attention. Parents often start wondering about [ADHD](/blog/adhd-or-poor-sleep-children.html).
 
 I am not saying mouth breathing causes ADHD. It doesn't. But poor sleep can look very much like it, and it can make things harder for a child who does have ADHD. It is worth ruling out before anyone reaches a conclusion about your child.
 

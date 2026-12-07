@@ -62,6 +62,8 @@ def render(md):
             out.append(f"<h2>{inline(block[3:])}</h2>")
         elif all(line.startswith("- ") for line in block.splitlines()):
             out.append("<ul>" + "".join(f"<li>{inline(l[2:])}</li>" for l in block.splitlines()) + "</ul>")
+        elif all(re.match(r"\d+\. ", line) for line in block.splitlines()):
+            out.append("<ol>" + "".join(f"<li>{inline(line.split('. ', 1)[1])}</li>" for line in block.splitlines()) + "</ol>")
         else:
             out.append(f"<p>{inline(' '.join(block.splitlines()))}</p>")
     return "\n".join(out)

@@ -29,6 +29,46 @@ GENERAL_PAGES = [{'slug': 'dental-crown-cost-delhi.html',
                   'E-max is a glass ceramic that lets light through like enamel, so it is a favourite for front '
                   'teeth.'],
                  'The doctor will tell you which material suits each tooth before you decide. Read more about <a href="/zirconia-crowns-delhi.html">zirconia crowns</a>.']),
+               ('Types of dental crowns',
+                ['You will hear four kinds of cap talked about. They differ in what they are made of, how they look '
+                 'and how long they hold up:',
+                 ['<strong>Metal crowns</strong> are strong and need little trimming of the tooth, but they look '
+                  'silver or gold, so most people only accept them at the very back.',
+                  '<strong>Metal-ceramic (PFM) crowns</strong> have porcelain baked over a metal shell. From the '
+                  'front they look like a tooth, but the porcelain can chip, and as the gum settles a dark line '
+                  'often shows at the edge.',
+                  '<strong>Zirconia crowns</strong> are a white ceramic with no metal at all, tough enough for molars '
+                  'and for people who grind.',
+                  '<strong>E-max (glass ceramic) crowns</strong> let light through like enamel, so they are the most '
+                  'natural looking on front teeth.'],
+                 'We only make the last two. When a patient asks us to redo an old crown, it is nearly always a '
+                 'metal-ceramic one that has gone grey at the gum or chipped, and that is why we stopped making '
+                 'them.']),
+               ('What decides the cost of a teeth cap',
+                ['Two caps can look alike in the mouth and still be priced very differently. These are the things '
+                 'that move the cost:',
+                 ['the material: metal, metal-ceramic, zirconia or E-max, and the grade of zirconia;',
+                  'who makes it: a crown milled from a scan in a well-equipped lab is a different job from one cast '
+                  'by hand from a putty mould;',
+                  'what the tooth needs first: a root canal, a core build-up or a post;',
+                  'one crown, or several joined into a bridge;',
+                  'a crown on your own tooth, or on an implant.'],
+                 'When you compare quotes, ask what material you are getting and where it is made. You get the exact '
+                 'cost for your tooth after the check-up, in writing, before any work starts.']),
+               ('Zirconia or ceramic: how to choose',
+                ['People often ask us whether zirconia or ceramic is better. It depends on the tooth.',
+                 ['For molars and premolars, which take the heaviest bite, zirconia is the safer choice.',
+                  'For a front tooth that shows when you smile, E-max usually blends in better, because it lets light '
+                  'through the way enamel does.',
+                  'If you grind or clench at night, zirconia, plus a night guard.',
+                  'If a dark tooth needs hiding, a zirconia base masks the colour better.'],
+                 'In one mouth it is common to have zirconia at the back and E-max at the front. The doctor will '
+                 'tell you which one he or she would pick for each tooth, and why.']),
+               ('Do you need a crown after a root canal?',
+                ['A back tooth that has had a root canal usually does need one. The tooth has lost a lot of '
+                 'structure to the decay and the treatment, and molars take a big chewing load, so without a cap '
+                 'they tend to crack, sometimes beyond saving. A front tooth with most of its walls still there can '
+                 'often manage with a filling. See <a href="/root-canal-cost-delhi.html">root canal treatment</a>.']),
                ('What a bridge costs',
                 ['A bridge replaces a missing tooth by joining crowns on the teeth either side. The cost depends on '
                  'how many teeth the bridge covers and the material you choose. See <a href="/dental-bridge-delhi.html">dental bridges</a> for the types we make.',
@@ -54,6 +94,17 @@ GENERAL_PAGES = [{'slug': 'dental-crown-cost-delhi.html',
            'Mostly because of the material and the lab behind it. A metal cap from an outside lab costs far less '
            'than a zirconia or E-max crown milled to fit, and zirconia crown cost in India also depends on the brand '
            'of zirconia used. Ask any clinic what material you are paying for. Ours are all metal-free.'),
+          ('What are the types of dental crowns?',
+           'Metal, metal-ceramic (porcelain fused to metal), zirconia and E-max glass ceramic. The first two have '
+           'metal in them. We make only zirconia and E-max, which are fully metal-free.'),
+          ('Is a crown necessary after a root canal?',
+           'For back teeth, usually yes, because a root-canal-treated molar is more likely to crack. A front tooth '
+           'that still has most of its structure can often be restored with a filling instead.'),
+          ('Are there any problems with zirconia crowns?',
+           'Zirconia itself rarely breaks. Problems usually come from the fitting: a crown left high can make the '
+           'bite feel wrong, and a rough surface can wear the tooth it bites against. Both are avoided by checking '
+           'the bite carefully and polishing the crown. Layered zirconia can chip at the porcelain layer, which is '
+           'why we use full zirconia on molars.'),
           ('Do you make metal or metal-ceramic crowns?',
            'No. We only make metal-free crowns: zirconia and E-max glass ceramic.'),
           ('Can I get a crown in one day?',
@@ -310,6 +361,25 @@ GENERAL_PAGES = [{'slug': 'dental-crown-cost-delhi.html',
                  'Some problems, like a narrow upper jaw or a crossbite, are easier to correct while a child is '
                  'still growing. Many children need nothing yet, and we simply check again later. See <a '
                  'href="/braces-cost-delhi.html">braces for children and adults</a>.']),
+               ('Looking after your child\'s teeth at home',
+                [['Brush twice a day from the first tooth. Under 3, a smear of fluoride toothpaste the size of a '
+                  'grain of rice; from 3 to 6, a pea-sized amount.',
+                  'Brush for them until they can tie their own shoelaces. Most children miss the back teeth.',
+                  "Don't put a baby to sleep with a bottle of milk or juice. It pools around the front teeth all "
+                  'night and is one of the commonest causes of decay we see in toddlers.',
+                  'Keep sweets and biscuits to mealtimes rather than through the day. How often teeth meet sugar '
+                  'matters more than how much.',
+                  'Thumb-sucking or a dummy is fine in small children. If it carries on after the adult front teeth '
+                  'start coming in, around 6 or 7, mention it at the next check-up.']]),
+               ('If your child knocks out or breaks a tooth',
+                ['Falls on the playground are common. For a <strong>milk tooth</strong> that is knocked out, '
+                 "don't try to put it back, as that can harm the adult tooth underneath. Bring your child in so we "
+                 'can check the area.',
+                 'An <strong>adult tooth</strong> that is knocked out is an emergency. Hold it by the white top, not '
+                 'the root, rinse it briefly if dirty, and put it back in the socket if you can, or carry it in a '
+                 'cup of milk. Then call 87449 85976 and come straight in. The sooner it goes back, the better its '
+                 'chance. See <a href="/toothache-emergency-dentist-rajouri-garden.html">same-day dental '
+                 'emergencies</a>.']),
                ('For nervous children',
                 ['Laughing gas (nitrous oxide) is a mild sedative breathed through a small nose mask. Your child '
                  'stays awake and can talk, but feels calm and a bit floaty. It wears off within minutes after the '
@@ -334,6 +404,14 @@ GENERAL_PAGES = [{'slug': 'dental-crown-cost-delhi.html',
           ('At what age can children get braces?',
            'Most full braces start once the adult teeth are in, usually between 11 and 14. An earlier check at 7 or '
            '8 tells you whether any treatment is needed sooner.'),
+          ('My child has a black spot on a tooth. Is it a cavity?',
+           'It might be. Brown or black spots on milk teeth are often early decay, though some are just staining. A '
+           'quick look in the chair tells the difference, and a small cavity found early only needs a small '
+           'filling.'),
+          ('What should I do if my child knocks out a tooth?',
+           "If it is a milk tooth, don't put it back; bring your child in for a check. If it is an adult tooth, put "
+           'it back in the socket or keep it in milk, and come straight to the clinic. Call 87449 85976 on the '
+           'way.'),
           ("Can I book my child's visit on a Sunday?",
            'Yes. Our Rajouri Garden clinic is open 7 days, 10 am to 7 pm. WhatsApp 80767 77307 to book.')],
   'cta': "Book your child's check-up"},
@@ -355,6 +433,16 @@ GENERAL_PAGES = [{'slug': 'dental-crown-cost-delhi.html',
                   'food packs behind it and the tooth in front is starting to decay;',
                   'it is growing sideways into the next tooth;',
                   'it is decayed and too far back to fill well.']]),
+               ('Swollen gum around a wisdom tooth',
+                ['When a wisdom tooth is only partly through, a flap of gum sits over it. Food and bacteria get '
+                 'trapped underneath, and the gum swells and hurts. Dentists call this pericoronitis. It often flares '
+                 'up when you are run down or have a cold.',
+                 ['Rinse gently with warm salt water after meals and brush the area carefully, even if it is sore.',
+                  'An ordinary painkiller helps. Don\'t put aspirin or clove on the gum, as it can burn it.',
+                  'Come in if it does not settle in a day or two. We clean under the flap and decide whether '
+                  'medicine is needed.'],
+                 'Come the same day if you have a fever, cannot open your mouth properly, or find it hard to '
+                 'swallow. If it keeps coming back, removing the tooth is usually the lasting fix.']),
                ('Who does the surgery',
                 ['Wisdom tooth surgery at the clinic is done by Dr Pushkar Sobti, our lead surgeon. He has an MDS '
                  'and postgraduate training in oral implantology, has been in practice since 2009, and does the '
@@ -372,7 +460,9 @@ GENERAL_PAGES = [{'slug': 'dental-crown-cost-delhi.html',
                  'in pieces so less bone is removed. Fine surgical work is done under magnification.']),
                ('Healing at home',
                 [['Some swelling for two to three days is normal. A cold pack on the cheek helps on the first day.',
-                  'Eat soft, cool food for the first day or two and chew on the other side.',
+                  'Eat soft, cool food for the first day or two and chew on the other side: curd, khichdi, dal, '
+                  'mashed potato, idli, lukewarm soup. Skip very hot, spicy or crunchy food until it is '
+                  'comfortable.',
                   "Don't smoke, spit hard or use a straw for a few days, so the clot stays in place.",
                   'Most people are back at work in a day or two. Stitches, if any, come out after about a week.'],
                  'If anything worries you while it heals, WhatsApp us on 80767 77307.'])],
@@ -394,6 +484,16 @@ GENERAL_PAGES = [{'slug': 'dental-crown-cost-delhi.html',
           ('Why do I need a CBCT scan for a wisdom tooth?',
            'Lower wisdom teeth are often close to a nerve. The 3D scan shows exactly how close, so the surgery can '
            'be planned safely.'),
+          ('How long does wisdom tooth pain last?',
+           'Pain from a swollen gum over a wisdom tooth usually eases in a few days once the area is kept clean, '
+           'but it tends to come back. After removal, soreness is worst on the second or third day and settles '
+           'within about a week. Pain that gets worse after day three should be checked.'),
+          ('Can a wisdom tooth cause fever?',
+           'Yes, an infected gum around a wisdom tooth can cause a mild fever along with swelling and difficulty '
+           'opening the mouth. That needs a dentist the same day.'),
+          ('What can I eat after wisdom tooth extraction?',
+           'Soft, cool or lukewarm food for the first day or two: curd, khichdi, dal, mashed potato, idli or soup. '
+           'Avoid hot drinks, spicy food and anything crunchy, and do not use a straw.'),
           ('How long does it take to heal?',
            'Swelling settles in two to three days and most people go back to work in a day or two. The gum fully '
            'heals over a few weeks.')],
@@ -820,8 +920,8 @@ GENERAL_PAGES += [
   'wa': 'Dentures',
   'name': 'Dentures',
   'title': "Dentures in Rajouri Garden: Full and Partial Dentures | Dr Sobti's Dental Care",
-  'desc': 'Full and partial dentures, denture repairs and relines, and fixed options on implants at Dr Sobti\'s Dental '
-          'Care, Rajouri Garden, West Delhi. Open 7 days, 10 am to 7 pm.',
+  'desc': 'Full, partial and flexible dentures, denture repairs and relines, and fixed options on implants at Dr '
+          'Sobti\'s Dental Care, Rajouri Garden, West Delhi. Open 7 days, 10 am to 7 pm.',
   'label': 'Treatments · Dentures',
   'h1': 'Dentures in Rajouri Garden',
   'intro': 'New dentures, a partial denture for a few missing teeth, or help with an old set that has gone loose. At '
@@ -836,6 +936,22 @@ GENERAL_PAGES += [
                   '<strong>Fixed teeth on implants</strong>, which stay in all the time, are another option for a '
                   'whole jaw. See <a href="/all-on-x-full-mouth-implants-rajouri-garden.html">All-on-X full mouth '
                   'implants</a>.']]),
+               ('Flexible dentures',
+                ['A flexible denture is a partial denture made from a soft nylon-type material instead of hard '
+                 'acrylic and metal. The pink base bends slightly, and it grips the teeth with gum-coloured clasps, so '
+                 'no metal hooks show when you smile.',
+                 ['It is light, thin and comfortable, and it does not snap if dropped.',
+                  'It suits a few missing teeth when the teeth around the gap are healthy.',
+                  'It is harder to reline or add a tooth to later than an acrylic denture.',
+                  'It is not the right choice for a whole jaw with no teeth left.'],
+                 'If you are thinking about flexible dentures, ask at the check-up whether one suits your mouth, or '
+                 'whether a standard partial, a bridge or an implant would serve you better.']),
+               ('Complete denture or teeth on implants?',
+                ['An upper complete denture usually holds well, because it seals against the palate. A lower one '
+                 'often does not, as there is less gum to sit on and the tongue lifts it. If a lower set keeps '
+                 'moving, two implants under it can hold it firmly, or a full fixed set on implants replaces the '
+                 'denture altogether. Our implant surgeon, Dr Pushkar Sobti, explains these options on <a '
+                 'href="https://dentalimplantsdelhi.com/">dentalimplantsdelhi.com</a>.']),
                ('How new dentures are made',
                 ['It takes a few short visits. We take impressions and measure how your jaws meet, then you try the '
                  'teeth in wax so you can see the shape and colour before the denture is finished. After it is '
@@ -865,6 +981,13 @@ GENERAL_PAGES += [
            'A bridge is fixed but needs the teeth beside the gap shaped for crowns. A partial denture comes out and '
            'leaves those teeth untouched. We look at your teeth and explain which suits you. See <a '
            'href="/dental-bridge-delhi.html">dental bridges</a>.'),
+          ('What are flexible dentures?',
+           'Partial dentures made from a bendable nylon-type material with gum-coloured clasps instead of metal '
+           'hooks. They are light and comfortable, and suit a few missing teeth when the remaining teeth are '
+           'healthy.'),
+          ('What is a teeth set?',
+           'It is the everyday name for a complete denture: a full set of artificial teeth on a gum-coloured base '
+           'for the upper or lower jaw. If only some teeth are missing, a partial denture is used instead.'),
           ('How much do dentures cost?',
            'It depends on the type and how many teeth. Call 87449 85976 or send a WhatsApp message on 80767 77307. '
            'After the check-up you get the cost in writing before anything is done.')],

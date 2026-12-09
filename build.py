@@ -44,7 +44,7 @@ CLINIC = {
 ADDRESS_LINE = f'{CLINIC["street"]}, {CLINIC["locality"]}, {CLINIC["region"]} {CLINIC["postcode"]}'
 MAP_EMBED = "https://maps.google.com/maps?q=Dr+Sobti%27s+Dental+Care,+J+12/26+Rajouri+Garden,+New+Delhi+110027&z=16&output=embed"
 IMPLANTS = "https://dentalimplantsdelhi.com"
-UPDATED = "2026-11-16"  # change when facts on the site change; shown to AI search as dateModified
+UPDATED = "2026-12-09"  # change when facts on the site change; shown to AI search as dateModified
 LINKEDIN_PUSHKAR = "https://www.linkedin.com/in/pushkar-sobti-159699200/"
 LINKEDIN_CLINIC = "https://www.linkedin.com/company/sobti-dental-clinic/"
 SMILE = "https://drparulssobti.com"
@@ -1382,9 +1382,14 @@ WEST_DELHI_NEARBY = [
 
 WEST_DELHI_FAQ = [
     ("Where is Dr Sobti's Dental Care in West Delhi?", "At J 12/26, First Floor, Rajouri Garden, New Delhi 110027, above Rajmandir. It is a short walk from Rajouri Garden metro station, where the Blue and Pink lines meet, so it is easy to reach from most of West Delhi."),
+    ("How do I choose the best dentist in West Delhi?", "Look for a dentist who examines you properly before quoting, explains your options and gives a written plan, has the scans and equipment for your treatment in the clinic, sterilises instruments properly, and has steady, detailed reviews from real patients. Check the doctor's Dental Council registration too. Ours are A-7647 (Dr Pushkar Sobti) and A-8604 (Dr Parul Sharma Sobti)."),
+    ("Who are the dentists at the clinic?", "Dr Pushkar Sobti, implantologist, in practice since 2009 with more than 5,000 implants placed, and Dr Parul Sharma Sobti, aesthetic dentist, who looks after smile design, veneers, whitening and everyday dentistry. Both see patients by prior appointment."),
     ("Is the clinic open on Sunday?", "Yes. It is open all seven days, 10 am to 7 pm. Dr Pushkar Sobti and Dr Parul Sharma Sobti see patients by prior appointment, so please call or WhatsApp first."),
-    ("Which treatments do patients from across West Delhi come for?", "Mostly dental implants and full mouth implants with Dr Pushkar Sobti, and veneers, whitening and smile design with Dr Parul Sharma Sobti, along with root canals, crowns, cleanings and children's dentistry."),
-    ("How are the reviews?", "The Rajouri Garden clinic is rated 5.0 out of 5 from 126 Google reviews. Patients most often mention clear explanations before treatment, painless procedures and the in-house scan and lab."),
+    ("Do you treat tooth pain the same day?", "Usually, yes. Call the clinic and we will fit you in as early as we can. Most toothaches are sorted with a root canal, a filling or an extraction once the tooth has been examined and, if needed, x-rayed."),
+    ("Do you see children?", "Yes. Children are seen for check-ups, fillings, baby-tooth problems and early orthodontic checks. Laughing gas is available for nervous children."),
+    ("Which treatments do patients from across West Delhi come for?", "Mostly dental implants and full mouth implants with Dr Pushkar Sobti, and veneers, whitening and smile design with Dr Parul Sharma Sobti, along with root canals, crowns, fillings, cleanings, wisdom teeth and children's dentistry."),
+    ("Does the clinic have its own scanner and lab?", "Yes. A CBCT 3D scanner, a dental microscope and an in-house lab, Titanium Arts Dental Studio, with three milling machines and two furnaces, are all on the same floor. Many crowns are made and fitted without sending anything outside."),
+    ("How are the reviews?", f"The Rajouri Garden clinic is rated {CLINIC['rating']} out of 5 from {CLINIC['review_count']} Google reviews. Patients most often mention clear explanations before treatment, painless procedures and the in-house scan and lab."),
     ("How much does a consultation cost?", "An in-clinic consultation with an examination and a written plan is ₹700."),
 ]
 
@@ -1412,7 +1417,7 @@ IMPLANT_AREA = {  # matching implant area pages on dentalimplantsdelhi.com (adde
 
 def area_links_html(skip=""):
     items = "".join(f'<li><a href="/{a["slug"]}.html">Patients from {e(a["area"])}</a></li>' for a in AREAS if a["slug"] != skip)
-    return f'<ul>{items}<li><a href="/dentist-west-delhi.html">All of West Delhi</a></li></ul>'
+    return f'<ul>{items}<li><a href="/dentist-west-delhi.html">Dentist in West Delhi: all areas</a></li></ul>'
 
 
 def why_cards():
@@ -1457,32 +1462,64 @@ def page_area(a):
 {cta_band()}"""
 
 
+WEST_DELHI_CHOOSE = [
+    ("A proper examination before any quote", "A good dentist looks, x-rays or scans first and then talks about cost. At our clinic every plan comes in writing after the examination, with the options explained."),
+    ("The right equipment in the clinic", "For implants and difficult root canals, a CBCT 3D scan and a microscope matter. Both are in our Rajouri Garden clinic, so you are not sent across town for a scan."),
+    ("Experience in what you need", "Ask how many cases of your kind the dentist has done. Dr Pushkar Sobti has placed more than 5,000 implants since 2009; Dr Parul Sharma Sobti focuses on smile design and everyday dentistry."),
+    ("Clean, safe instruments", "Instruments are sterilised in a Class B autoclave and single-use items are used once. You are welcome to ask to see how it is done."),
+    ("Real, steady reviews", "Read what patients say about the treatment you need. Our Rajouri Garden clinic is rated %s from %s Google reviews." % (CLINIC['rating'], CLINIC['review_count'])),
+    ("Easy to reach, easy to come back to", "Most treatments take more than one visit. We are at Rajouri Garden metro, open all seven days, with a lift and parking close by."),
+]
+
+
 def page_west_delhi():
     areas = "".join(
         f'<div class="card"><h3><a href="/{a["slug"]}.html">{e(a["area"])}</a></h3><p>{e(a["route"][0][1] if a["route"][0][0] == "By metro" else a["route"][1][1])}</p></div>'
         for a in AREAS)
     near = "".join(f"<li><strong>{e(n)}</strong>: {e(d)}</li>" for n, d in WEST_DELHI_NEARBY)
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(ans)}</p></details>" for q, ans in WEST_DELHI_FAQ)
-    return pagehead("Dentist in West Delhi: Dr Sobti's Dental Care, Rajouri Garden", "West Delhi",
-                    "One clinic for implants, smile design and family dentistry, in the middle of West Delhi at Rajouri Garden metro. Open all seven days, 10 am to 7 pm.") + f"""
-<section><div class="wrap">
-  <div class="section-head"><h2>Why West Delhi patients choose Dr Sobti's</h2><p class="lead">Rated {CLINIC['rating']} from {CLINIC['review_count']} Google reviews. A family practice since 1982, with the Rajouri Garden clinic opened in 2024.</p></div>
-  {why_cards()}
-</div></section>
+    choose = "".join(f'<article class="card"><h3>{e(t)}</h3><p>{e(d)}</p></article>' for t, d in WEST_DELHI_CHOOSE)
+    reviews = review_cards([r for r in REVIEWS if r[3] == "rg"][:6])
+    return pagehead("Dentist in West Delhi, at Rajouri Garden metro", "West Delhi",
+                    "Dr Sobti's Dental Care is a family dental practice in the middle of West Delhi: implants, root canals, fillings, cleanings, children's dentistry and smile design under one roof, with our own 3D scanner and lab. Open all seven days, 10 am to 7 pm.") + f"""
 <section><div class="wrap" style="max-width:860px">
-  <div class="section-head"><h2>Treatments at the clinic</h2></div>
-  {AREA_TREATMENTS}
+  <div class="prose">
+  <p>People searching for the best dentist in West Delhi usually want three things: a dentist who explains before treating, treatment that doesn't hurt more than it has to, and a clinic they can reach easily. Our clinic at J 12/26, Rajouri Garden sits where the Blue and Pink metro lines meet, so patients come to us from Punjabi Bagh, Tilak Nagar, Janakpuri, Vikaspuri, Paschim Vihar and the colonies in between.</p>
+  <p>The Sobti family has looked after teeth in West Delhi since 1982, when our first clinic opened in Vishnu Garden. The Rajouri Garden clinic opened in 2024 and is rated {CLINIC['rating']} from {CLINIC['review_count']} Google reviews.</p>
+  </div>
 </div></section>
 <section class="tint"><div class="wrap">
-  <div class="section-head"><h2>Pages for each area</h2><p class="lead">Implant patients: see <a href="{IMPLANTS}/dental-implants-west-delhi/">travel times to our implant clinic from each area</a>.</p></div>
+  <div class="section-head"><div class="eyebrow">Our dentists</div><h2>Who will treat you</h2></div>
+  {doctors_html()}
+</div></section>
+<section><div class="wrap">
+  <div class="section-head"><div class="eyebrow">A short guide</div><h2>How to choose the best dentist in West Delhi for you</h2><p class="lead">"Best" depends on what you need. These are the things worth checking at any clinic, and how we handle each one.</p></div>
+  <div class="grid g3">{choose}</div>
+</div></section>
+<section class="tint"><div class="wrap" style="max-width:860px">
+  <div class="section-head"><div class="eyebrow">Treatments</div><h2>Everyday and specialist dentistry in one place</h2></div>
+  {AREA_TREATMENTS}
+  <p style="margin-top:14px">For smile design, veneers and whitening, see <a href="{SMILE}/">Dr Parul Sharma Sobti's smile design site</a>. For implants, see <a href="{IMPLANTS}/dental-implants-west-delhi/">dental implants for West Delhi patients</a>.</p>
+</div></section>
+<section><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Equipment</div><h2>A 3D scanner, a microscope and our own lab</h2>
+  <p class="lead">A CBCT 3D scanner and a dental microscope are in the treatment rooms. Crowns, bridges, veneers and implant teeth are made at <a href="/lab.html">Titanium Arts Dental Studio, our in-house lab</a>, on the same floor. Cleanings use air polishing, which few clinics nearby offer.</p></div>
+  {machine_grid(LAB_MACHINES)}
+</div></section>
+<section class="tint"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Reviews</div><h2>What West Delhi patients say</h2><p class="lead">In their own words, from Google. <a href="/reviews.html">Read more reviews</a>.</p></div>
+  <div class="grid g3">{reviews}</div>
+</div></section>
+<section><div class="wrap">
+  <div class="section-head"><h2>Getting here from your area</h2><p class="lead">Implant patients: see <a href="{IMPLANTS}/dental-implants-west-delhi/">travel times to our implant clinic from each area</a>.</p></div>
   <div class="grid g2">{areas}</div>
 </div></section>
-<section><div class="wrap" style="max-width:860px">
+<section class="tint"><div class="wrap" style="max-width:860px">
   <div class="section-head"><h2>Close by</h2><p class="lead">Rajouri Garden station is where the Blue and Pink lines meet, so these colonies are only a stop or two away.</p></div>
   <ul>{near}</ul>
 </div></section>
-<section class="tint"><div class="wrap">{visit_html()}</div></section>
-<section><div class="wrap" style="max-width:860px">
+<section><div class="wrap">{visit_html()}</div></section>
+<section class="tint"><div class="wrap" style="max-width:860px">
   <div class="section-head"><h2>Questions</h2></div>
   {faq}
 </div></section>
@@ -1512,7 +1549,7 @@ def page_treatment(t):
   <div class="prose">{secs}</div>
   <div>
     <figure style="margin:0 0 22px"><img src="/assets/img/{hero_f}" alt="{e(hero_c)}" width="1200" height="900" loading="lazy" style="width:100%;height:auto;border-radius:16px"><figcaption class="muted">{e(hero_c)}</figcaption></figure>
-    <div class="pricebox"><h3>At a glance</h3><ul>{facts}</ul>
+    <div class="pricebox"><h3>At a glance</h3><ul>{facts}<li><strong>Patients from</strong>: Rajouri Garden and <a href="/dentist-west-delhi.html">across West Delhi</a></li></ul>
     <p class="muted" style="margin:12px 0 0">Every plan comes with a written estimate after your examination.</p></div>
   </div>
 </div></section>
@@ -1605,7 +1642,8 @@ def page_general(g):
     {price_box}
     <div class="pricebox" style="margin-top:18px"><h3>At a glance</h3><ul>{facts}
       <li><strong>Where</strong>: {e(ADDRESS_LINE)}, above Rajmandir</li>
-      <li><strong>Timings</strong>: open 7 days, 10 am to 7 pm</li></ul></div>
+      <li><strong>Timings</strong>: open 7 days, 10 am to 7 pm</li>
+      <li><strong>Patients from</strong>: Rajouri Garden and <a href="/dentist-west-delhi.html">across West Delhi</a></li></ul></div>
   </div>
 </div></section>
 <section class="tint"><div class="wrap">
@@ -1685,7 +1723,7 @@ PAGES = [
 
 
 PAGES.append(("dentist-west-delhi.html", "Best Dentist in West Delhi | Dr Sobti's Dental Care",
-              f"Looking for the best dentist in West Delhi? Dental implants, smile design and family dentistry at Rajouri Garden metro. Rated {CLINIC['rating']} from {CLINIC['review_count']} Google reviews. Open 7 days.",
+              f"Looking for the best dentist in West Delhi? Dr Pushkar Sobti and Dr Parul Sharma Sobti at Rajouri Garden metro: root canals, fillings, implants, kids and smile design. Rated {CLINIC['rating']} from {CLINIC['review_count']} Google reviews. Open 7 days.",
               page_west_delhi, "contact.html", [crumbs_schema("dentist-west-delhi.html", "West Delhi"), faq_schema(WEST_DELHI_FAQ)], 0.8))
 for _a in AREAS:
     PAGES.append((f"{_a['slug']}.html", f"{_a['keyword']} | Dr Sobti's Dental Care, Rajouri Garden",

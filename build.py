@@ -1172,10 +1172,24 @@ AREAS = [
             ("By car", "Drive along Najafgarh Road past Tilak Nagar to Rajouri Garden. The clinic has a lift, and parking is close by."),
         ],
         "intro": "Patients from Janakpuri, including A, B, C and D blocks, Asalatpur and Possangipur, come to our Rajouri Garden clinic mainly for dental implants, full mouth implants and smile design, because the clinic has its own CBCT 3D scanner and dental lab on the same floor.",
+        "title": "Dentist for Janakpuri, 4 Metro Stops Away | Dr Sobti's Dental Care",
+        "desc": "Looking for a dentist in Janakpuri? Dr Sobti's Dental Care in Rajouri Garden is 4 Blue Line stops from Janakpuri East. Tooth pain, root canals, kids, cleaning and implants. Open 7 days.",
+        "h1": "Looking for a dentist in Janakpuri?",
+        "doctors": True,
+        "guide_lead": "Janakpuri has plenty of dental clinics. Here is what is worth weighing, and where a short trip to Rajouri Garden makes sense.",
+        "guide": [
+            ("Tooth pain today", 'If a tooth is hurting, call or WhatsApp in the morning and the desk will try to fit you in the same day. Janakpuri East to Rajouri Garden is four stops on the Blue Line. Read more about <a href="/toothache-emergency-dentist-rajouri-garden.html">tooth pain and emergencies</a>.'),
+            ("Root canals and crowns in fewer visits", 'Many <a href="/root-canal-cost-delhi.html">root canals</a> can be finished in one sitting, and <a href="/zirconia-crowns-delhi.html">zirconia crowns</a> are made in our own lab on the same floor, so there is less to-and-fro from Janakpuri.'),
+            ("Children and parents in one place", 'Check-ups and cleaning for parents, and <a href="/kids-dentist-delhi.html">gentle first visits for children</a>, with laughing gas for nervous children, at the same clinic and on the same day if you book together.'),
+            ("Implants planned in 3D", 'The CBCT scanner is inside the clinic, so an implant plan does not mean a separate trip to a scan centre. See <a href="https://dentalimplantsdelhi.com/dental-implants-janakpuri/">dental implants for Janakpuri patients</a>.'),
+        ],
         "faq": [
             ("Is Dr Sobti's Dental Care in Janakpuri?", "No. The clinic is in Rajouri Garden, four metro stops from Janakpuri East on the Blue Line. Many Janakpuri patients choose to travel for implant and smile work because the scan, the surgery and the lab are all in one place."),
             ("Why travel from Janakpuri for dental implants?", "Dr Pushkar Sobti has placed more than 5,000 implants since 2009. Each case is planned on the clinic's own CBCT scan with guided surgery, and the implant teeth are made in the in-house lab, so you do not visit three different places."),
             ("Is the clinic open on Sundays?", "Yes, 10 am to 7 pm every day of the week, by appointment."),
+            ("How long does it take to reach from Janakpuri?", "About 15 to 20 minutes by car from Janakpuri District Centre along Najafgarh Road, or four Blue Line stops from Janakpuri East. Allow more time in the evening rush."),
+            ("Can I be seen the same day for tooth pain?", "Often, yes. Call or WhatsApp in the morning and the desk will try to fit you in that day."),
+            ("Do you see children from Janakpuri?", "Yes. Dr Parul Sharma Sobti sees children for check-ups, fillings and milk-tooth care, and laughing gas is available for nervous children."),
         ],
     },
     {
@@ -1189,10 +1203,24 @@ AREAS = [
             ("By metro", "Take the metro to Janakpuri West or Janakpuri East and change to the Blue Line towards Noida or Vaishali. Get off at Rajouri Garden; the clinic is a short walk away."),
         ],
         "intro": "Vikaspuri is one of West Delhi's biggest residential areas, and many of our implant and full mouth patients come from its blocks and from nearby Hastsal and Krishna Park. They travel to Rajouri Garden for a team that plans, places and makes the implant teeth under one roof.",
+        "title": "Dentist for Vikaspuri, 6 km Down Najafgarh Road | Dr Sobti's Dental Care",
+        "desc": "Looking for a dentist in Vikaspuri? Dr Sobti's Dental Care in Rajouri Garden is about 17 minutes by car. Tooth pain, root canals, cleaning, kids and implants. Open 7 days, lift and parking.",
+        "h1": "Looking for a dentist in Vikaspuri?",
+        "doctors": True,
+        "guide_lead": "There are dental clinics on most Vikaspuri blocks. Here is when the 17-minute drive to Rajouri Garden is worth it.",
+        "guide": [
+            ("When a tooth hurts", 'Call or WhatsApp in the morning and the desk will try to see you the same day. The clinic is open every day, Sundays included. More on <a href="/toothache-emergency-dentist-rajouri-garden.html">tooth pain and emergencies</a>.'),
+            ("Fewer trips for crowns and root canals", 'Many <a href="/root-canal-cost-delhi.html">root canals</a> are finished in one sitting, and crowns are made in <a href="/lab.html">our own lab</a> on the same floor, which matters when you are driving in from Vikaspuri.'),
+            ("Parents who need dentures or implants", 'The clinic is on the first floor with a lift and parking close by. For loose dentures, see <a href="/dentures-rajouri-garden.html">dentures</a>, or <a href="https://dentalimplantsdelhi.com/dental-implants-vikaspuri/">implants for Vikaspuri patients</a>.'),
+            ("Cleaning and gum care", '<a href="/teeth-cleaning-cost-delhi.html">Scaling and air polishing</a>, and <a href="/gum-treatment-rajouri-garden.html">gum treatment</a> if your gums bleed when you brush.'),
+        ],
         "faq": [
             ("Do you have a clinic in Vikaspuri?", "No. Our clinic is in Rajouri Garden. We would rather tell you that plainly: patients from Vikaspuri come to us for implants, full mouth implants and smile work, and we try to keep the number of visits low."),
             ("How many visits does an implant need?", "Usually a consultation with a CBCT scan, the surgery visit, and a visit for the final tooth after the implant has healed, plus short check-ups. Your plan, written after the scan, tells you exactly how many."),
             ("Can elderly patients manage the visit?", "Yes. The clinic is on the first floor and has a lift, and there is parking close by."),
+            ("How long is the drive from Vikaspuri?", "About 17 minutes by car along Najafgarh Road (Shivaji Marg), roughly 6 km. Allow more time in the evening rush."),
+            ("Can I be seen the same day for tooth pain?", "Often, yes. Call or WhatsApp in the morning and the desk will try to fit you in that day."),
+            ("Is the clinic open on Sunday?", "Yes. It is open all seven days, 10 am to 7 pm, by appointment."),
         ],
     },
     {
@@ -1223,6 +1251,17 @@ AREAS = [
             ("By metro", "Take the Green Line to Punjabi Bagh, walk across to Punjabi Bagh West on the Pink Line, and ride two stops to Rajouri Garden. The clinic is a short walk from the station."),
         ],
         "intro": "Families from Paschim Vihar, from the A and B blocks, Sunder Vihar, Jwala Heri, Meera Bagh and Mianwali Nagar, come to our Rajouri Garden clinic for check-ups, fillings, root canals, crowns and children's dentistry, as well as dental implants and smile design. Meera Bagh is about 15 minutes away by car along Outer Ring Road, and the clinic is open seven days, so Sunday appointments are easy to fit in.",
+        "title": "Dentist for Paschim Vihar and Meera Bagh | Dr Sobti's Dental Care, Rajouri Garden",
+        "desc": "Looking for a dentist in Paschim Vihar? Dr Sobti's Dental Care in Rajouri Garden is about 20 minutes away through Punjabi Bagh. Tooth pain, root canals, kids, cleaning and implants. Open 7 days.",
+        "h1": "Looking for a dentist in Paschim Vihar?",
+        "doctors": True,
+        "guide_lead": "Paschim Vihar and Meera Bagh families come to us for everyday care as well as implants. Here is what to expect.",
+        "guide": [
+            ("Same-day help for tooth pain", 'Call or WhatsApp in the morning and the desk will try to see you that day, Sundays included. More on <a href="/toothache-emergency-dentist-rajouri-garden.html">tooth pain and emergencies</a>.'),
+            ("One clinic for the whole family", 'Check-ups, <a href="/teeth-cleaning-cost-delhi.html">cleaning</a>, fillings and <a href="/root-canal-cost-delhi.html">root canals</a> for adults, and <a href="/kids-dentist-delhi.html">children\'s dentistry</a> with laughing gas for nervous children.'),
+            ("Crowns from our own lab", '<a href="/zirconia-crowns-delhi.html">Zirconia crowns</a> and bridges are made in the lab on the same floor, so fitting them takes fewer trips from Paschim Vihar.'),
+            ("Implants and full mouth teeth", 'Planned on the clinic\'s own CBCT scan with Dr Pushkar Sobti. See <a href="https://dentalimplantsdelhi.com/dental-implants-paschim-vihar/">dental implants for Paschim Vihar patients</a>.'),
+        ],
         "faq": [
             ("Is there a Dr Sobti's clinic in Paschim Vihar?", "No. The clinic is in Rajouri Garden, a short drive from Paschim Vihar through Punjabi Bagh, or a short metro ride with one change to the Pink Line."),
             ("What do patients from Paschim Vihar usually come for?", "Mostly dental implants and full mouth implants with Dr Pushkar Sobti, and veneers, whitening and smile design with Dr Parul Sharma Sobti, plus root canals and crowns."),
@@ -1435,8 +1474,24 @@ def page_area(a):
                     if a["slug"] in IMPLANT_AREA else "")
     drive = (f'<p class="muted" style="margin-top:18px">It takes {e(a["drive"])} (Google Maps, checked on a weekday late morning). Allow more time in the evening rush.</p>'
              if a.get("drive") else "")
-    return pagehead(f"{e(a['keyword'])}: Dr Sobti's Dental Care, Rajouri Garden", f"Patients from {a['area']}",
-                    e(a["intro"])) + f"""
+    guide = ""
+    if a.get("guide"):
+        cards = "".join(f"<div class=\"card\"><h3>{e(t)}</h3><p>{d}</p></div>" for t, d in a["guide"])
+        guide = f"""
+<section class="tint"><div class="wrap">
+  <div class="section-head"><h2>Choosing a dentist when you live in {e(a['area'])}</h2><p class="lead">{e(a.get('guide_lead', ''))}</p></div>
+  <div class="grid g2">{cards}</div>
+</div></section>"""
+    doctors = ""
+    if a.get("doctors"):
+        doctors = f"""
+<section><div class="wrap">
+  <div class="section-head"><h2>The dentists {e(a['area'])} patients see</h2><p class="lead">Two dentists work at the Rajouri Garden clinic. Both see patients by appointment, so call or WhatsApp to book.</p></div>
+  {doctors_html()}
+</div></section>"""
+    h1 = a.get("h1") or f"{e(a['keyword'])}: Dr Sobti's Dental Care, Rajouri Garden"
+    return pagehead(h1, f"Patients from {a['area']}",
+                    e(a["intro"])) + guide + doctors + f"""
 <section><div class="wrap">
   <div class="section-head"><h2>Getting here from {e(a['area'])}</h2><p class="lead">Our <a href="/">dental clinic in Rajouri Garden</a> is {a['distance']} from {e(a['area'])}. It is open every day, 10 am to 7 pm, by appointment.</p></div>
   <div class="grid g2">{route}</div>
@@ -1726,8 +1781,8 @@ PAGES.append(("dentist-west-delhi.html", "Best Dentist in West Delhi | Dr Sobti'
               f"Looking for the best dentist in West Delhi? Dr Pushkar Sobti and Dr Parul Sharma Sobti at Rajouri Garden metro: root canals, fillings, implants, kids and smile design. Rated {CLINIC['rating']} from {CLINIC['review_count']} Google reviews. Open 7 days.",
               page_west_delhi, "contact.html", [crumbs_schema("dentist-west-delhi.html", "West Delhi"), faq_schema(WEST_DELHI_FAQ)], 0.8))
 for _a in AREAS:
-    PAGES.append((f"{_a['slug']}.html", f"{_a['keyword']} | Dr Sobti's Dental Care, Rajouri Garden",
-                  f"Dentist for {_a['area']} patients: Dr Sobti's Dental Care, J 12/26 Rajouri Garden, {_a['distance']} away. Implants, smile design, root canals. Open 7 days, 10 am to 7 pm.",
+    PAGES.append((f"{_a['slug']}.html", _a.get("title") or f"{_a['keyword']} | Dr Sobti's Dental Care, Rajouri Garden",
+                  _a.get("desc") or f"Dentist for {_a['area']} patients: Dr Sobti's Dental Care, J 12/26 Rajouri Garden, {_a['distance']} away. Implants, smile design, root canals. Open 7 days, 10 am to 7 pm.",
                   (lambda a=_a: page_area(a)), "contact.html",
                   [crumbs_schema(f"{_a['slug']}.html", f"Patients from {_a['area']}"), faq_schema(_a["faq"])], 0.6))
 

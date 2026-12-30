@@ -40,7 +40,7 @@ CLINIC = {
     "maps": "https://maps.google.com/maps?cid=6577991291147149801",
     "review_link": "https://search.google.com/local/writereview?placeid=ChIJf7C_p8MDDTkR6WFwRDq4SVs",
     "rating": "5.0",
-    "review_count": 126,
+    "review_count": 128,
 }
 ADDRESS_LINE = f'{CLINIC["street"]}, {CLINIC["locality"]}, {CLINIC["region"]} {CLINIC["postcode"]}'
 MAP_EMBED = "https://maps.google.com/maps?q=Dr+Sobti%27s+Dental+Care,+J+12/26+Rajouri+Garden,+New+Delhi+110027&z=16&output=embed"
@@ -479,7 +479,7 @@ TREATMENT_GROUPS = [
         "items": [
             ("Veneers in Delhi", f"{SMILE}/veneers.html", "from ₹10,000 per tooth"),
             ("Teeth whitening cost in Delhi", f"{SMILE}/teeth-whitening-cost-delhi.html", "from ₹8,000"),
-            ("Smile makeover", f"{SMILE}/treatments.html", "case by case"),
+            ("Smile makeover", f"{SMILE}/smile-makeover-delhi.html", "case by case"),
             ("Composite bonding", f"{SMILE}/treatments.html", ""),
         ],
         "more": (f"{SMILE}/", "drparulssobti.com"),
@@ -666,7 +666,7 @@ HOME_FAQ = [
     ("Can I see a dentist today for tooth pain?", "Call 87449 85976 or WhatsApp 80767 77307 before you come. The clinic is open every day from 10 am to 7 pm, and the front desk tries to fit in anyone in pain the same day."),
     ("Do you treat children?", "Yes. The clinic sees patients of all ages, including children, for check-ups, fillings and other routine care."),
     ("Who places dental implants at Dr Sobti's Dental Care?", "Dr Pushkar Sobti (BDS, MDS, PG in Oral Implantology, UCAM), who has placed more than 5,000 implants since 2009. A single implant with crown starts from ₹35,000 and All-on-X (All-on-4 or All-on-6) from ₹2,00,000 per jaw; the exact price follows a CBCT scan."),
-    ("How do patients rate the clinic?", "Dr Sobti's Dental Care in Rajouri Garden is rated 5.0 out of 5 from 126 Google reviews. Patients most often mention the in-house CBCT scan and lab, clear explanations before treatment and painless procedures."),
+    ("How do patients rate the clinic?", f"Dr Sobti's Dental Care in Rajouri Garden is rated {CLINIC['rating']} out of 5 from {CLINIC['review_count']} Google reviews. Patients most often mention the in-house CBCT scan and lab, clear explanations before treatment and painless procedures."),
 ]
 
 
@@ -814,7 +814,7 @@ def page_treatments():
         ("Basal implants", "An option for some patients with thin or low bone.", f"{IMPLANTS}/basal-implants-delhi/", "Basal implants"),
         ("Veneers", "Thin porcelain or composite facings that change the colour and shape of front teeth. From ₹10,000 per tooth.", f"{SMILE}/veneers.html", "Veneers"),
         ("Teeth whitening", "In-clinic whitening, from ₹8,000 depending on the case.", f"{SMILE}/teeth-whitening-cost-delhi.html", "Whitening cost"),
-        ("Smile makeover", "A combined plan (whitening, veneers, bonding, aligners) designed digitally first. Priced case by case.", f"{SMILE}/treatments.html", "Smile design"),
+        ("Smile makeover", "A combined plan (whitening, veneers, bonding, aligners) designed digitally first. Priced case by case.", f"{SMILE}/smile-makeover-delhi.html", "Smile design"),
         ("Clear aligners", "Removable clear trays that straighten teeth gradually.", "/clear-aligners-cost-delhi.html", "Clear aligners"),
         ("Braces", "Fixed braces for teenagers and adults.", "/braces-cost-delhi.html", "Braces"),
         ("Root canal treatment", "Saves an infected or badly decayed tooth; often finished in one sitting.", "/root-canal-cost-delhi.html", "Root canal"),
@@ -1045,7 +1045,7 @@ FAQ_GROUPS = [
         ("How are instruments sterilised?", "In a Class B autoclave, and single-use items are used once."),
     ]),
     ("Choosing a dentist in West Delhi", [
-        ("How do patients rate Dr Sobti's Dental Care?", "Dr Sobti's Dental Care in Rajouri Garden is rated 5.0 out of 5 from 126 Google reviews (November 2026). Reviews often mention painless treatment, clear explanations and having the CBCT scan and lab in the clinic."),
+        ("How do patients rate Dr Sobti's Dental Care?", f"Dr Sobti's Dental Care in Rajouri Garden is rated {CLINIC['rating']} out of 5 from {CLINIC['review_count']} Google reviews. Reviews often mention painless treatment, clear explanations and having the CBCT scan and lab in the clinic."),
         ("What should I look for in an implant clinic?", "Ask who places the implant and how many they have placed, whether a CBCT scan is used to plan it, which implant brand you will get, what warranty applies and whether the price is given in writing. Dr Sobti's Dental Care answers all of these in a written plan before treatment."),
         ("Do you treat patients from abroad?", "Yes. Message the clinic on WhatsApp with your X-ray or CBCT and your travel dates. The clinic can provide a medical visa invitation letter and plan your visits around your travel."),
         ("Do you treat children?", "Yes. The clinic sees patients of all ages, including children, for check-ups, fillings and preventive care."),
@@ -1763,7 +1763,7 @@ PAGES = [
      "Crowns, veneers and implant teeth made on site at Titanium Arts Dental Studio, the in-house digital lab of Dr Sobti's Dental Care, Rajouri Garden. Same-day crowns for many patients.",
      page_lab, "about.html", [crumbs_schema("lab.html", "Our lab")] + video_ld(LAB_VIDEOS, "lab.html"), 0.6),
     ("reviews.html", "Patient Reviews | Dr Sobti's Dental Care, Rajouri Garden",
-     "Rated 5.0 by 126 patients on Google. Read what patients say about implants, root canals, cleanings and smile work at Dr Sobti's Dental Care, Rajouri Garden.",
+     f"Rated {CLINIC['rating']} by {CLINIC['review_count']} patients on Google. Read what patients say about implants, root canals, cleanings and smile work at Dr Sobti's Dental Care, Rajouri Garden.",
      page_reviews, "reviews.html", [crumbs_schema("reviews.html", "Reviews")], 0.6),
     ("videos.html", "Videos: Clinic Tour, Patient Stories and Our Lab | Dr Sobti's Dental Care",
      "Watch a tour of Dr Sobti's Dental Care, Rajouri Garden, patient testimonials, and crowns and bridges made in our in-house lab, plus implant and smile makeover videos.",

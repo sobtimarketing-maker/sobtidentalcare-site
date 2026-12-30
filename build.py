@@ -19,6 +19,7 @@ import clinic_blog
 ROOT = Path(__file__).parent
 OUT = ROOT / "_site"
 SITE = "https://www.sobtidentalcare.com"
+GA4_ID = "G-LH3PX35WRL"  # Google Analytics 4 measurement ID, same on all 3 clinic sites
 
 # ---- Clinic details: keep identical to the Google Business Profile ----
 CLINIC = {
@@ -371,6 +372,9 @@ def layout(path, title, desc, body, current, extra_ld=(), og_image="assets/img/s
 <link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="/assets/style.css">
 <script type="application/ld+json">{ld}</script>
+<!-- Google Analytics 4: counts website visits (property "Dr Sobti's Dental Care") -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA4_ID}');</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -1729,6 +1733,8 @@ def page_privacy():
 <p>We use these details only to reply to you, to call you back, to book and remind you about appointments, and to plan your treatment. We do not sell or rent your details to anyone, and we do not share them with other clinics.</p>
 <h2>Who sees it</h2>
 <p>Only our doctors and front desk team. Your details are kept in our clinic records and lead sheets, which only the clinic team can open. Facebook, Instagram, WhatsApp and Google handle the messages and forms you send through them under their own privacy policies.</p>
+<h2>Visit statistics</h2>
+<p>This website uses Google Analytics to count visits and see which pages are read, so we can improve the site. It records things like the page, the time and the type of device, not your name or phone number. You can block it with your browser's privacy settings.</p>
 <h2>Health information</h2>
 <p>Anything you tell us about your teeth or health is kept confidential and is used only for your care.</p>
 <h2>Your choices</h2>

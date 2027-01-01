@@ -9,7 +9,7 @@ Each post is a Markdown file in content/blog/ named NN-slug.md:
     TITLE: Post title
     DATE: 2026-11-24
     DESC: Meta description, under 160 characters.
-    AUTHOR: Dr Pushkar Sobti | Dr Parul Sharma Sobti | Dr Sobti's Dental Care
+    AUTHOR: Dr Pushkar Sobti | Dr Parul Sharma Sobti | Dr Pushkar Sobti and Dr Parul Sharma Sobti (general posts) | Dr Sobti's Dental Care
     SEOTITLE: (optional) full Google title, used as-is instead of "TITLE | Dr Sobti's Dental Care"
     CALL: (optional) number for a "Call" button in the closing box, e.g. 080767 77307
     ---
@@ -27,6 +27,17 @@ from pathlib import Path
 
 DIR = Path(__file__).resolve().parent / "content" / "blog"
 e = html.escape
+
+
+def author_schema(author, SITE):
+    """One Person, two Persons ("Dr A and Dr B", Dr's rule 1 Jan 2027 for general posts), or the clinic."""
+    if author.startswith("Dr Sobti"):
+        return {"@type": "Organization", "name": author, "@id": f"{SITE}/#clinic"}
+    def person(name):
+        pid = f"{SITE}/#dr-parul" if "Parul" in name else f"{SITE}/#dr-pushkar" if "Pushkar" in name else None
+        return {"@type": "Person", "name": name, **({"@id": pid} if pid else {})}
+    names = [n.strip() for n in author.split(" and ")]
+    return person(names[0]) if len(names) == 1 else [person(n) for n in names]
 
 
 def today_ist():
@@ -134,9 +145,7 @@ def pages(SITE, layout_helpers):
         art = {"@type": "BlogPosting", "headline": p["title"], "description": p["desc"], "url": url,
                "datePublished": p["date"].isoformat(), "dateModified": p["date"].isoformat(),
                "inLanguage": "en-IN", "mainEntityOfPage": url,
-               "author": ({"@type": "Organization", "name": p["author"], "@id": f"{SITE}/#clinic"}
-                          if p["author"].startswith("Dr Sobti") else {"@type": "Person", "name": p["author"], **({"@id": f"{SITE}/#dr-parul"} if "Parul" in p["author"] else
-                                                                     {"@id": f"{SITE}/#dr-pushkar"} if "Pushkar" in p["author"] else {})}),
+               "author": author_schema(p["author"], SITE),
                "publisher": {"@id": f"{SITE}/#clinic"}}
         ld = [art, crumbs_schema(p["path"], p["title"])]
         if p["faq"]:

@@ -1,7 +1,7 @@
 TITLE: Child toothache at night: what to do until morning
 DATE: 2027-01-12
 DESC: Your child wakes up crying with a toothache. What helps at home tonight, what to avoid, which signs mean you should not wait, and what happens when you bring them in.
-AUTHOR: Dr Sobti's Dental Care
+AUTHOR: Dr Pushkar Sobti and Dr Parul Sharma Sobti
 SEOTITLE: Child Toothache at Night: What to Do Until Morning | Dr Sobti's Dental Care
 CALL: 087449 85976
 ---

@@ -1,7 +1,7 @@
 TITLE: Tooth enamel erosion: why teeth turn sensitive and see-through at the edges
 DATE: 2027-01-05
 DESC: What wears away enamel, how to tell if it is happening to you, and what helps. From our dentists at Dr Sobti's Dental Care, Rajouri Garden.
-AUTHOR: Dr Sobti's Dental Care
+AUTHOR: Dr Pushkar Sobti and Dr Parul Sharma Sobti
 SEOTITLE: Tooth Enamel Erosion: Causes, Signs and Treatment | Dr Sobti's Dental Care, Rajouri Garden
 CALL: 087449 85976
 ---

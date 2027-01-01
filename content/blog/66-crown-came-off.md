@@ -1,7 +1,7 @@
 TITLE: Crown came off? What to do with it
 DATE: 2027-01-16
 DESC: Your cap or crown has come off. Should you stick it back yourself, how to look after the tooth until your visit, and when a crown can be put back versus replaced.
-AUTHOR: Dr Sobti's Dental Care
+AUTHOR: Dr Pushkar Sobti and Dr Parul Sharma Sobti
 SEOTITLE: Crown Came Off? What to Do With It | Dr Sobti's Dental Care, Rajouri Garden
 CALL: 087449 85976
 ---

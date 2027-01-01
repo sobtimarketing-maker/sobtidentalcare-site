@@ -1,8 +1,8 @@
-TITLE: Root canal treatment in Delhi: what decides the cost
+TITLE: Why no two root canals are the same
 DATE: 2027-01-09
-DESC: Why one root canal costs more than another: the tooth, the number of canals, infection, the crown afterwards and more. Explained by our dentists in Rajouri Garden, without the sales talk.
+DESC: Why one root canal takes more work than another: the tooth, the number of canals, infection, the crown afterwards and more. Explained by our dentists in Rajouri Garden, without the sales talk.
 AUTHOR: Dr Parul Sharma Sobti
-SEOTITLE: Root Canal Treatment Cost in Delhi: What Decides It | Dr Sobti's Dental Care, Rajouri Garden
+SEOTITLE: Why No Two Root Canals Are the Same | Dr Sobti's Dental Care, Rajouri Garden
 CALL: 087449 85976
 ---
 "What will a root canal cost?" is a fair question, and the honest answer is that it depends on the tooth. Two root canals can look the same on a bill and be very different pieces of work. Here is what actually makes the difference, so the estimate you get makes sense.

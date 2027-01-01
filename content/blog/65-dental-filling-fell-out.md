@@ -1,7 +1,7 @@
 TITLE: Dental filling fell out? What to do next
 DATE: 2027-01-14
 DESC: A filling has come out while eating. Is it an emergency, how to protect the tooth until your visit, and why a filling falls out in the first place.
-AUTHOR: Dr Sobti's Dental Care
+AUTHOR: Dr Pushkar Sobti and Dr Parul Sharma Sobti
 SEOTITLE: Dental Filling Fell Out? What to Do Next | Dr Sobti's Dental Care, Rajouri Garden
 CALL: 087449 85976
 ---
